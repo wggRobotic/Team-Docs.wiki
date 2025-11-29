@@ -5,6 +5,8 @@ We design, build and program our own mobile robots and compete in  **RoboCup Res
 ---
 
 ## Who we are
+![Bild1](https://github.com/user-attachments/assets/5d3d20ef-bbe1-44d3-afaf-fe0c6cfe32e8)
+
 
 **Mentors:**
 
