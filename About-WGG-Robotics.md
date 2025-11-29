@@ -6,14 +6,32 @@ We design, build and program our own mobile robots and compete in  **RoboCup Res
 
 ## Who we are
 
-- **School:** Willibald-Gluck-Gymnasium Neumarkt  
-- **Location:** Neumarkt in der Oberpfalz, Bavaria, Germany  
-- **Focus:** Rescue robotics, autonomous navigation and all-terrain robots  
-- **Team members:** motivated students from different grades  
-- **Mentors:** teachers and external partners supporting hardware, software & project work  
+**Mentors:**
 
-We work mainly in the school’s **Makerspace**, where we have access to 3D printers, electronics, tools and computers for CAD, simulation and programming.
+- **Tobias Wagner**: 
+He is the team mentor, and he helps with delivering or ordering the needed parts for our robot. He also gives good advice and tips on how to assemble the robot. Additionally, our mentor also gives us directions when needed.
 
+- **Antonello Pastore**:
+- **Raffael Pöggel**:
+
+**Members:**
+- **Jonas Nicklas**:
+He is our main programmer and does most of the software work. He also helps the other team members by explaining and teaching them how to code.
+
+- **Florian Schäff**:
+He focuses on making the 3D design of the chassis of our robot. He also helps Lino with building the robot.
+
+- **Dalea Badri**:
+Dalea focuses on taking care of the logistics and organizes the TDP. She is also in charge of our social media account.
+
+- **Fiona Schäff**:
+Fiona’s emphasis is on the logistics as well and she handles the TDP together with Dalea, too. If help is needed with the hardware, she lends a hand. She overlookes the whole team.
+
+- **Lino Odenbach**:
+Lino’s job is to work on the hardware with Florian Schäff and constructing the robot.
+
+- **Christopher Zech**:
+Since he is quite talented and interested in math and programming, he focuses on all the informatics and mathematical aspects as well as programming and the software. He works closely together with Jonas.
 ---
 
 ## What we work on
