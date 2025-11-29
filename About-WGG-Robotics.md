@@ -52,15 +52,6 @@ Our main topics are:
 - **Simulation & AI**  
   Testing robots in virtual environments and experimenting with intelligent behaviour.
 
-Some of our current robots and platforms include:
-
-- a **Mars-style RMRC rover**
-- a **quadruped robo dog**
-- an **all-terrain crawler**
-- test platforms for **SLAM** and sensor experiments
-
-More details can be found on the project pages in this wiki.
-
 ---
 
 ## How our team is organized
@@ -73,6 +64,8 @@ We usually work in small **sub-teams**, for example:
 - **Documentation & Media** – writing guides, taking photos, maintaining this wiki  
 
 Students often change roles over time to learn new skills and understand the robot as a whole.
+
+![IMG_5054](https://github.com/user-attachments/assets/432f2cd2-5e96-4c71-b23b-0701083c8d02)
 
 ---
 
@@ -109,6 +102,10 @@ Over the last years, WGG Robotics has:
 - expanded from a small group to a larger team with different sub-projects
 
 This wiki is our place to collect that experience and make it easier for new students to join and continue our work.
+
+![German_open](https://github.com/user-attachments/assets/01025643-6bd3-430e-a562-43650c6db712)
+
+
 
 ---
 
