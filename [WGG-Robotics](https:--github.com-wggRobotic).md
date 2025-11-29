@@ -1,1 +1,0 @@
-[WGG Robotics](https://github.com/wggRobotic)
