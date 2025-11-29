@@ -7,6 +7,7 @@ Our insperiation came from [Spot](https://bostondynamics.com/products/spot/) by 
 And now, here is our Idefix!
 
 ![idefix_rendered](https://github.com/user-attachments/assets/a0b55f80-51b5-4a60-b191-22b90b98eda2)
+![robodog_prototyp](https://github.com/user-attachments/assets/fa6cc4b4-3944-4e14-9e58-a3b119fdba75)
 
 
 All components, a list of the parts etc. can be found here: [Hardware](https://github.com/wggRobotic/CAD-Files-Idefix)
