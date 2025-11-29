@@ -1,5 +1,3 @@
-# About WGG Robotics
-
 **WGG Robotics** is the student robotics team of  **Willibald-Gluck-Gymnasium Neumarkt (Bavaria, Germany).**
 
 We design, build and program our own mobile robots and compete in  **RoboCup Rescue / Rapidly Manufactured Robot Challenge (RMRC)** and other robotics events. Our team brings together students from different grades who enjoy engineering, coding and solving real-world problems with robots.
