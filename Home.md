@@ -34,10 +34,6 @@ Each project page contains:
 - hardware overview (mechanics, electronics, sensors)
 - software stack (ROS 2, simulation, control)
 - build notes and lessons learned
-
-Overview:  
-[[Robots and Projects]]
-
 ---
 
 ## 3. Competitions
@@ -76,7 +72,6 @@ Information about the people and partners behind WGG Robotics:
 - press articles and media appearances
 
 More details:  
-[[Team & Mentors]]  
 [[Sponsors and Media]]
 
 ---
