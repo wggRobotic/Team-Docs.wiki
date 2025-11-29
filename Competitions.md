@@ -28,3 +28,10 @@ The RoboCupRescue Robot League is an international community of teams from all o
 ## RoboCup 2024 - Eindhoven
 ![ab78c7fb-ec2e-4f1f-a879-ad4a7027759c](https://github.com/user-attachments/assets/05ef1df4-adaa-4660-b209-eb6a3700a82e)
 
+## RoboCup 2025 - German Open (Nuremberg)
+![Bild2](https://github.com/user-attachments/assets/cacc582d-aea6-4ad0-8e56-285f64552641)
+
+## P-Seminar Award 2025
+![IMG_6935](https://github.com/user-attachments/assets/ab8edf2e-b782-437c-8796-656b3aa6dbab)
+
+
