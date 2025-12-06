@@ -27,21 +27,35 @@ We try to use all support as efficiently as possible: for long-lasting hardware,
 If you are interested in supporting WGG Robotics, please contact us at **robotik@wgg-neumarkt.de**.
 ---
 
+
+<img width="503" height="80" alt="Siemens_AG" src="https://github.com/user-attachments/assets/17bdaa7b-56f8-4d31-bdab-8954016f60ef" />
+<img width="209" height="80" alt="Eduart" src="https://github.com/user-attachments/assets/18eeb707-d68c-4a9e-be43-5375195d0d3c" />
+<img width="326" height="80" alt="TH Nuernberg" src="https://github.com/user-attachments/assets/14dcb114-26f0-4e10-9328-fe5dd9ea30eb" />
+<img width="402" height="80" alt="Faulhaber" src="https://github.com/user-attachments/assets/5b496453-b411-441f-a86c-b7ee31c4953f" />
+<img width="201" height="80" alt="würth" src="https://github.com/user-attachments/assets/113931ae-0655-48e0-9bd2-109944e2f561" />
+<img width="152" height="80" alt="Dehn" src="https://github.com/user-attachments/assets/69840b9c-d9bc-4bf5-95da-11b98a54031a" />
+<img width="256" height="80" alt="Raiffeisenbank" src="https://github.com/user-attachments/assets/0f46456a-ec16-49f8-beaa-a71978165b06" />
+
+
+---
 ### Press & Media Coverage
 
 Here we collect selected articles, reports and posts about WGG Robotics:
+### Press & Media Coverage
 
-- *[Year]* – **Title of article/report** – *Name of newspaper / website*  
-  Short note what the article is about (e.g. RoboCup result, new robot, award…).
+- **2025 – „Preisgekröntes P-Seminar: Dafür wurde ‘Mobile Robotik’ am Neumarkter WGG ausgezeichnet“ – Nürnberger Nachrichten (online)**  
+  Article about the P-Seminar “Mobile Robotik” receiving the regional P-Seminar award and the work of WGG Robotics.  
+  [Read article](https://www.nn.de/region/neumarkt/preisgekrontes-p-seminar-dafur-wurde-mobile-robotik-am-neumarkter-wgg-ausgezeichnet-1.14879164)
 
-- *[Year]* – **Title of article/report** – *TV / radio / online*  
-  Short note.
+- **2025 – „RoboCup German Open 2025 in Nürnberg“ – YouTube**  
+  Video report on the participation of students from Willibald-Gluck-Gymnasium Neumarkt in the RoboCup German Open 2025 in Nuremberg.  
+  [Watch on YouTube](https://www.youtube.com/watch?v=w62u9QEgB7s)
 
-- *[Year]* – **Title of social media post or campaign** – *Platform / account*  
-  Short note.
+- **2025 – „Auszeichnung des Projekt-Seminars ‘Mobile Robotik’ am Willibald-Gluck-Gymnasium“ – Neumarktaktuell**  
+  Local news article about the P-Seminar award, the project work and the external partners supporting WGG Robotics.  
+  [Read article](https://www.neumarktaktuell.de/news/auszeichnung-des-projekt-seminars-mobile-robotik-am-willibald-gluck-gymnasium-69082/25-10-2025)
 
-This overview is meant to show how our work is seen from the outside and to give future team members
-and partners a quick impression of our activities.
+This overview is meant to show how our work is seen from the outside and to give future team members and partners a quick impression of our activities.
 
 ---
 
