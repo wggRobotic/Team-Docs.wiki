@@ -1,4 +1,8 @@
-# Introduction
+# For the software repository, click [here](https://github.com/wggRobotic/quac)
+
+# About
+
+## Introduction
 
 QUAC (**QU**ad-wheel **A**ll-terrain **C**rawler) is a compact and robust four-wheel rescue robot designed for rough terrain and autonomous operations in the [RoboCup RMRC league](https://github.com/wggRobotic/Team-Docs/wiki/Competitions#robocup---rapidly-manufactured-robot-challenge).
 
@@ -6,8 +10,23 @@ QUAC is intended to be robust, easy-to-maintain robot for students: mechanics, e
 
 https://github.com/user-attachments/assets/d6883b0b-e545-47df-a6aa-70b057763b31
 
+## Goals and Requirements
+We started working on this robot to participate in the RMRC League of the 2026 Robocup in Incheon, South Korea. The obstacle courses include the following challenges
+ - driving through and over the terrain (obviously)
+ - gripping and moving certain elements
+ - pressing buttons
+ - creating a map of the area
+ - scanning qrcodes
+ - detecting sources of heat
+ - detecting sources of magnetic fields
+ - recognizing hazmat signs
 
-# Designing Process
+Further more, everything done autonomous would give quadruple the points, which quickly became our main focus.
+
+## Designing Process
+
+Because autonomous conquering of the parkour was the main goal, we all agreed that we'll design the robot around that. A "complicated" robot design like for our [N10](https://github.com/wggRobotic/Team-Docs/wiki/N10-%E2%80%93-RMRC-Rover) on the one hand would make it difficult to model and to know, where each movable component is currently, but we also had a massive pool of potential error sources each time we encountered one. That's why we decided on a simple structure with 4 wheels, which are fixed to the robots's chassis.
+
 All parts are designed and assembled in Autodesk Fusion CAD Software. 
 
 ![Crawler_cad](https://github.com/user-attachments/assets/bb323e08-f58d-4497-82e3-83ba6895eac4)
@@ -40,12 +59,31 @@ Custom built 20V-22V Battery Pack
 
 ## Wheel Motors
 ## Robotic arm
+## Sensors
+### Lidar
+
+### Video / Depth
+
+### Thermal camera
 
 # Software
+All software related to this robot can be found [here](https://github.com/wggRobotic/quac)
 ## Architecture
+For easy (network) communication between different components, we use the [Robot Operating System 2 (ROS2)](https://docs.ros.org/en/jazzy/index.html) for everything except (depth) image transmission for performance reasons
+
 ## Back end (robot)
+The robot's computer itself runs software for sensor data (Video, Lidar data) and hardware control.
+
+The driving wheels and arm servos are implemented as ros2_control hardware interfaces for a diff_drive_controller and joint_trajectory_controller respectively.
+
+The lidar's scan results published by [Slamtec's programm](https://github.com/Slamtec/rplidar_ros/tree/ros2) for exactly that
+
+Finally, the cameras' video streams are transmitted via GStreamer for optimal performance
+
 ## Front end (remote machine)
-### Monitoring
+The remote machine runs software for visualization, processing the sensor data, autonomous driving, generating maps and sending velocity commands to the robot
+
+### Visualization
 The Robots state and Sensor Information is visualized in rviz2
 ![rviz2](https://github.com/user-attachments/assets/6f2811e2-7e68-4478-aa4c-178c25cfb60a)
 
