@@ -8,7 +8,7 @@ QUAC (**QU**ad-wheel **A**ll-terrain **C**rawler) is a compact and robust four-w
 
 QUAC is intended to be robust, easy-to-maintain robot for students: mechanics, electronics and software can be accessed and modified easily and quickly, making it ideal for experimenting with new drive concepts, sensor setups and autonomous navigation strategies.
 
-https://github.com/user-attachments/assets/d6883b0b-e545-47df-a6aa-70b057763b31
+https://github.com/user-attachments/assets/9bc54b41-1b58-4f63-86b1-dafbe2ec1d4e
 
 ## Goals and Requirements
 We started working on this robot to participate in the RMRC League of the 2026 Robocup in Incheon, South Korea. The obstacle courses include the following challenges
@@ -85,11 +85,13 @@ The remote machine runs software for visualization, processing the sensor data, 
 
 ### Visualization
 The Robots state and Sensor Information is visualized in rviz2
-![rviz2](https://github.com/user-attachments/assets/6f2811e2-7e68-4478-aa4c-178c25cfb60a)
+
+![rviz2](https://github.com/user-attachments/assets/a74ec733-44ae-4e76-8566-e7506082d8e9)
 
 ## Simulation
-The Robot can be simulated in Gazebo, although we currently have issues getting the wheel friction right right
-![gazebo](https://github.com/user-attachments/assets/0052a129-563a-4f50-8765-5cd5b04ac660)
+The Robot can be simulated in Gazebo, although we currently have issues getting the wheel friction right
+
+![gazebo](https://github.com/user-attachments/assets/c310d912-bc0b-4766-ad25-d55ab380d84b)
 
 
 # Part List
