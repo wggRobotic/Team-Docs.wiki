@@ -1,2 +1,1 @@
-[Instagram - WGG Robotic]
-(https://www.instagram.com/wgg_robotic/)
+[Instagram - WGG Robotic](https://www.instagram.com/wgg_robotic/)
