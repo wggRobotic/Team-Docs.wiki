@@ -24,10 +24,10 @@ He is our main programmer and does most of the software work. He also helps the 
 He focuses on making the 3D design of the chassis of our robot. He also helps Lino with building the robot.
 
 - **Dalea Badri**:
-Dalea focuses on taking care of the logistics and organizes the TDP. She is also in charge of our social media account.
+Dalea focuses on taking care of the logistics and organizes the TDP. She is also in charge of our social media account and overlooks the Team with Fiona.
 
 - **Fiona Schäff**:
-Fiona’s emphasis is on the logistics as well and she handles the TDP together with Dalea, too. If help is needed with the hardware, she lends a hand. She overlookes the whole team.
+Fiona’s focused on the logistics as well and she handles the TDP and overlooks the whole Team together with Dalea. If help is needed with the hardware, she lends a hand. 
 
 - **Lino Odenbach**:
 Lino’s job is to work on the hardware with Florian Schäff and constructing the robot.
@@ -80,7 +80,7 @@ Our way of working is project-based and hands-on:
    We sketch concepts, discuss different solutions and decide on a first design.
 
 3. **Build & test**  
-   We build hardware, write software and test early – even if the robot is not perfect yet.
+   We build hardware, write software and test early, even if the robot is not perfect yet.
 
 4. **Iterate & improve**  
    We analyse what went wrong, fix problems and improve the design step by step.
@@ -88,7 +88,7 @@ Our way of working is project-based and hands-on:
 5. **Document & share**  
    We write down what we learned so future team members (and other schools) can reuse our work.
 
-Mistakes are normal and important for learning – we try to see every failure as data and feedback.
+Mistakes are normal and important for learning, that’s why we try to see every failure as data and feedback.
 
 ---
 
