@@ -79,4 +79,4 @@ More details:
 ## 6. How to contribute
 
 **Contact:** robotik@wgg-neumarkt.de  
-**Instagram:** [@wgg_robotik](https://www.instagram.com/wgg_robotik/)
+**Instagram:** [@wgg_robotic](https://www.instagram.com/wgg_robotic/)
