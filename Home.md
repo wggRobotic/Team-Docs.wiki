@@ -8,7 +8,7 @@ Here we collect all important information about our **robots**, **projects**, **
 
 ## 1. About WGG Robotics
 
-WGG Robotics is a student team focusing on mobile robots for´rescue scenarios and autonomous navigation.
+WGG Robotics is a student team focusing on mobile robots for rescue scenarios and autonomous navigation.
 
 We:
 - design and build our own robots (rovers, quadrupeds, crawlers)
