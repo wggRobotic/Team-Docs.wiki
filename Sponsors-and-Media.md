@@ -60,4 +60,4 @@ This overview is meant to show how our work is seen from the outside and to give
 ---
 
 **Contact:** robotik@wgg-neumarkt.de  
-**Instagram:** [@wgg_robotik](https://www.instagram.com/wgg_robotik/)
+**Instagram:** [@wgg_robotic](https://www.instagram.com/wgg_robotic/)
