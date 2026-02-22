@@ -69,6 +69,8 @@ Custom built 20V-22V Battery Pack
 # Software
 All software related to this robot can be found [here](https://github.com/wggRobotic/quac)
 ## Architecture
+![software_architecture_visualisation](https://github.com/user-attachments/assets/6b1d2538-9821-476d-9b4e-331267e5c03a)
+
 For easy (network) communication between different components, we use the [Robot Operating System 2 (ROS2)](https://docs.ros.org/en/jazzy/index.html) for everything except (depth) image transmission for performance reasons
 
 ## Back end (robot)
@@ -79,6 +81,20 @@ The driving wheels and arm servos are implemented as ros2_control hardware inter
 The lidar's scan results published by [Slamtec's programm](https://github.com/Slamtec/rplidar_ros/tree/ros2) for exactly that
 
 Finally, the cameras' video streams are transmitted via GStreamer for optimal performance
+
+### Object detection
+We detect foam cylinders and hazmat signs with custom yolo model we trained with [ultralytics](https://docs.ultralytics.com/modes/train/#multi-gpu-training). The version is mostly important for performance, not for compatibility (at least for the newer ones). These are run in [NVIDIA DeepStream](https://catalog.ngc.nvidia.com/orgs/nvidia/collections/deepstream_sdk) with the [ultralytics yolo integration](https://docs.ultralytics.com/guides/deepstream-nvidia-jetson/) with TensorRT
+
+#### Hazmat signs (defined [here](https://rrl.robocup.org/forms-guides-labels/))
+- Model: YOLO26n
+- Dataset: https://universe.roboflow.com/kauil/hazmat-h6fgb/dataset/16
+
+#### Foam cylinders
+- Model: YOLO11n
+- Dataset: created by us
+
+Other Links:
+https://docs.nvidia.com/metropolis/deepstream/5.0DP/DeepStream_32_2019/index.html#page/DeepStream_Development_Guide/deepstream_app_config.3.2.html#wwpID0E0XB0HA
 
 ## Front end (remote machine)
 The remote machine runs software for visualization, processing the sensor data, autonomous driving, generating maps and sending velocity commands to the robot
@@ -104,8 +120,8 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Waveshare Serial Bus Servo Driver Board | 1 | https://www.waveshare.com/product/bus-servo-adapter-a.htm |
 | Waveshare Industrial USB TO RS485 Bidirectional Converter | 1 | https://www.waveshare.com/product/usb-to-rs485-b.htm |
 | Matek BEC PRO | 2 | https://www.premium-modellbau.de/matek-bec-pro-12s-9-55v-zu-5v/8v/12v-einstellbar-bec12s-pro |
-| Slamtec RPLIDAR A2M8 | 1 | ? |
-| Intel RealSense D435 | 2 | ? |
+| Slamtec RPLIDAR A2M8 | 1 | https://www.amazon.de/-/en/Slamtec-Scanning-Obstacle-Avoidance-Navigation/dp/B07T8XHJ9X?th=1&psc=1 |
+| Intel RealSense D435 | 2 | https://www.mybotshop.de/Intel-RealSense-Depth-Camera-D435-Camera-Only_1 |
 
 
 
