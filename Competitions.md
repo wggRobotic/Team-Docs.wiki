@@ -47,7 +47,7 @@ In March 2025, Nuremberg had the chance to host the entire German Open competiti
 
 Since changing to a project seminar in the 2024/25 school year, our group has grown significantly. Thanks to our excellent teamwork, achievements and project management, we are proud to announce that we have won the ‘Best Project Seminar’ award in our region, Oberpfalz, and in Bavaria as a whole.
 
-###2026
+### 2026
 
 On Tuesday 24th February 2026, we took part in the ‘Jugend Forscht’ competition and can even report two successes: Christopher Zech won second prize for his project on ‘Autonomous Robot Navigation Using Sensor Data – Rescue AI’, while Jonas Nicklas took first prize, thereby winning the regional competition. He focused on the design and construction of a quadrupet robot. In addition, both received a special prize in the form of a magazine subscription.
 
