@@ -22,6 +22,17 @@ The RoboCupRescue Robot League is an international community of teams from all o
 
 # Photos and short reports
 
+Taking part in numerous events with our robot has enabled spectators to see it in action and recognise the necessary aspects of building and controlling such a robot. These events have also given us the opportunity to exchange ideas with other groups, receive helpful information and suggestions for improving our robot, and pass on our own ideas. 
+
+### 2023
+One of the events took place at the Christoph-Jakob-Treu School in Lauf. During our stay from the 17th to the 18th of March 2023, several courses were offered to us so that we could deepen our understanding of programming and building the parkour.  Throughout the project, the team had ample opportunity to collaborate on developing the robot. Software and hardware experts were able to freely exchange ideas and design new concepts under the guidance of teachers and experts.
+
+Towards the end of the 2022/23 school year, the final of the 'Robots Unite!' project took place at our school. Supervised and organised by Professor Stefan May from the Georg Simon Ohm University of Applied Sciences, the project was designed to encourage participating student teams to collaborate with each other and with their robots to complete a large course, to which all teams had contributed. The course itself was modelled on the well-known video game Portal and included challenging sections as well as entertaining mini-games. Despite some minor technical issues, the day was a remarkable success overall, and it was also covered by the local press. The test also drew our attention to some faults in our robots, which we were subsequently able to rectify.
+
+Our visit to the 'Langen Nacht der Wissenschaft' in November 2023 gave us access to various tools and the opportunity to learn from the organiser's professional knowledge. We also had the chance to test our robot with different par course elements. Although they were incredibly challenging for N10, we gained valuable insight into areas for improvement. We benefited from the helpful and inspiring exchange with other schools at this event, and our teamwork skills were strengthened.
+
+In autumn 2023, we took part in the German Open at the Consumenta in Nuremberg. We achieved third place overall and won the team competition. This gave us an opportunity to identify the weaknesses of N10 and gain an understanding of how the competition in Eindhoven will work.
+
 ## Consumenta 2024 - Nuremberg
 ![12_RMRC_League](https://github.com/user-attachments/assets/82f07079-0eec-4030-943d-1fb730d69fb6)
 
