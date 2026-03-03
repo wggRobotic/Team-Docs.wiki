@@ -33,13 +33,19 @@ Our visit to the 'Langen Nacht der Wissenschaft' in November 2023 gave us access
 
 In autumn 2023, we took part in the German Open at the Consumenta in Nuremberg. We achieved third place overall and won the team competition. This gave us an opportunity to identify the weaknesses of N10 and gain an understanding of how the competition in Eindhoven will work.
 
-###2024
+### 2024
 
 The final meeting of the participating schools in our region before RoboCup 2024 on 18 June took place at the Technical University of Applied Sciences in Nuremberg. Unfortunately, we experienced some hardware and software issues, but we also had the opportunity to revisit the RoboCup-related challenges and exchange ideas with professionals, as well as discuss problems and receive assistance.
 
 From 17 to 21 July 2024, we took part in the 2024 RoboCup World Championship in Eindhoven. Despite facing many difficulties, we are proud to have gained new international contacts, valuable experience, and strengthened our team spirit. What's more, we won the team competition once again!
 
 In autumn 2024, the German Open RMRC competitions were held again as part of the Consumenta trade fair in Nuremberg, in which we participated.
+
+### 2025
+
+In March 2025, Nuremberg had the chance to host the entire German Open competition, including all its categories, for the first time. Not only did we achieve a pretty good result (4th place) with our participation, but we also won the team challenge again, as well as the innovation award for being the only team to completly self- build a whole robodog for the entire competition. 
+
+Since changing to a project seminar in the 2024/25 school year, our group has grown significantly. Thanks to our excellent teamwork, achievements and project management, we are proud to announce that we have won the ‘Best Project Seminar’ award in our region, Oberpfalz, and in Bavaria as a whole.
 
 ## Consumenta 2024 - Nuremberg
 ![12_RMRC_League](https://github.com/user-attachments/assets/82f07079-0eec-4030-943d-1fb730d69fb6)
