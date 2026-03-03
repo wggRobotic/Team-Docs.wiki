@@ -33,6 +33,14 @@ Our visit to the 'Langen Nacht der Wissenschaft' in November 2023 gave us access
 
 In autumn 2023, we took part in the German Open at the Consumenta in Nuremberg. We achieved third place overall and won the team competition. This gave us an opportunity to identify the weaknesses of N10 and gain an understanding of how the competition in Eindhoven will work.
 
+###2024
+
+The final meeting of the participating schools in our region before RoboCup 2024 on 18 June took place at the Technical University of Applied Sciences in Nuremberg. Unfortunately, we experienced some hardware and software issues, but we also had the opportunity to revisit the RoboCup-related challenges and exchange ideas with professionals, as well as discuss problems and receive assistance.
+
+From 17 to 21 July 2024, we took part in the 2024 RoboCup World Championship in Eindhoven. Despite facing many difficulties, we are proud to have gained new international contacts, valuable experience, and strengthened our team spirit. What's more, we won the team competition once again!
+
+In autumn 2024, the German Open RMRC competitions were held again as part of the Consumenta trade fair in Nuremberg, in which we participated.
+
 ## Consumenta 2024 - Nuremberg
 ![12_RMRC_League](https://github.com/user-attachments/assets/82f07079-0eec-4030-943d-1fb730d69fb6)
 
