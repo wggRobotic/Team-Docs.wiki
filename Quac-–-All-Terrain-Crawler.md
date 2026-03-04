@@ -119,9 +119,9 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 
 # Part List
 
-| Part | Quantiy | Buy Link |
-|----------|----------|----------|
-| Nvidia Jetson orin nano developer kit | 1  | https://www.berrybase.de/nvidia-jetson-orin-nano-developer-kit-8gb  |
+| Part | Quantiy | Buy Link | Price |
+|----------|----------|----------|----------|
+| Nvidia Jetson orin nano developer kit | 1  | https://www.berrybase.de/nvidia-jetson-orin-nano-developer-kit-8gb  | 
 | Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  |
 | Waveshare ST3215 Servo | 3  | https://www.waveshare.com/product/robotics/motors-servos/servos/st3215-servo.htm  |
 | Waveshare Serial Bus Servo Driver Board | 1 | https://www.waveshare.com/product/bus-servo-adapter-a.htm |
