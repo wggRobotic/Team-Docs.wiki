@@ -30,11 +30,12 @@ Because autonomous conquering of the parkour was the main goal, we all agreed th
 All parts are designed and assembled in Autodesk Fusion CAD Software. 
 
 ![Crawler_cad](https://github.com/user-attachments/assets/bb323e08-f58d-4497-82e3-83ba6895eac4)
-![Bild1](https://github.com/user-attachments/assets/3505da00-9f3a-47e2-bb48-78f3d72299ae)
+![Crawler_v1](https://github.com/user-attachments/assets/fdf07d85-dcc0-4096-af9c-986b5242d5b4)
 
 # Structure
 ## Chassis
 ### Materials
+
 Our chassis is made out of
 
  - 3d printed parts printed by our 3d Printer
