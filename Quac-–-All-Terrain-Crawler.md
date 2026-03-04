@@ -25,6 +25,8 @@ Further more, everything done autonomous would give quadruple the points, which 
 
 ## Designing Process
 
+![Bild1](https://github.com/user-attachments/assets/3505da00-9f3a-47e2-bb48-78f3d72299ae)
+
 Because autonomous conquering of the parkour was the main goal, we all agreed that we'll design the robot around that. A "complicated" robot design like for our [N10](https://github.com/wggRobotic/Team-Docs/wiki/N10-%E2%80%93-RMRC-Rover) on the one hand would make it difficult to model and to know, where each movable component is currently, but we also had a massive pool of potential error sources each time we encountered one. That's why we decided on a simple structure with 4 wheels, which are fixed to the robots's chassis.
 
 All parts are designed and assembled in Autodesk Fusion CAD Software. 
@@ -35,6 +37,7 @@ All parts are designed and assembled in Autodesk Fusion CAD Software.
 ## Chassis
 ### Materials
 Our chassis is made out of
+
  - 3d printed parts printed by our 3d Printer
  - Aluminum profiles bought of the Internet
  - thin wooden plates cut by our laser cutter
