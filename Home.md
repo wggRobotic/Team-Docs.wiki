@@ -26,7 +26,7 @@ Our main robots and platforms are documented on separate pages:
 
 - [[N10 – RMRC Rover]]
 - [[Idefix – Quadruped Robo Dog]]
-- [[Quac – All-Terrain Crawler]]
+- [[QUAC – All-Terrain Crawler]]
 - [[SLAM Test Platform – "noname"]]
 
 Each project page contains:
