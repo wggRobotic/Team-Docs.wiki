@@ -51,6 +51,9 @@ Since changing to a project seminar in the 2024/25 school year, our group has gr
 
 On Tuesday 24th February 2026, we took part in the ‘Jugend Forscht’ competition and can even report two successes: Christopher Zech won second prize for his project on ‘Autonomous Robot Navigation Using Sensor Data – Rescue AI’, while Jonas Nicklas took first prize, thereby winning the regional competition. He focused on the design and construction of a quadrupet robot. In addition, both received a special prize in the form of a magazine subscription.
 
+### 2026 RoboCup Incheon
+We plan to participate in the RoboCup Incheon 2026 with our newest robot, [QUAC](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler).
+
 ## Consumenta 2024 - Nuremberg
 ![12_RMRC_League](https://github.com/user-attachments/assets/82f07079-0eec-4030-943d-1fb730d69fb6)
 
