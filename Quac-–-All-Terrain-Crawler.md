@@ -73,6 +73,7 @@ Custom built 20V-22V Battery Pack
 All software related to this robot can be found [here](https://github.com/wggRobotic/quac)
 ## Architecture
 ![software_architecture_visualisation](https://github.com/user-attachments/assets/6b1d2538-9821-476d-9b4e-331267e5c03a)
+<img width="1831" height="601" alt="Crawler drawio" src="https://github.com/user-attachments/assets/c5f3952b-98b5-4bf1-9817-21871ec05e99" />
 
 For easy (network) communication between different components, we use the [Robot Operating System 2 (ROS2)](https://docs.ros.org/en/jazzy/index.html) for everything except (depth) image transmission for performance reasons
 
@@ -104,6 +105,7 @@ The remote machine runs software for visualization, processing the sensor data, 
 
 ### Visualization
 The Robots state and Sensor Information is visualized in rviz2
+
 
 ![rviz2](https://github.com/user-attachments/assets/a74ec733-44ae-4e76-8566-e7506082d8e9)
 
