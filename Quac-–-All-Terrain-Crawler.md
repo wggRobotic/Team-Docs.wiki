@@ -142,10 +142,21 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Matek BEC PRO 12s | 2 | https://www.premium-modellbau.de/matek-bec-pro-12s-9-55v-zu-5v/8v/12v-einstellbar-bec12s-pro | 25,9 | 51,8 |
 | Slamtec RPLIDAR A2M8 | 1 | https://www.amazon.de/-/en/Slamtec-Scanning-Obstacle-Avoidance-Navigation/dp/B07T8XHJ9X?th=1&psc=1 | 279 | 279|
 | Intel RealSense D435 | 2 | https://www.mybotshop.de/Intel-RealSense-Depth-Camera-D435-Camera-Only_1 | 420 | 840 |
-| Waveshare Aluminium Case for Jetson Orin | 1 |  | 25 | 25 |
+| Waveshare Aluminium Case for Jetson Orin | 1 |  | 25 (sponsored) | - |
 | Raspberry Pi 5 8GB | 1 |  | 81,9 | 81,9 |
 | Raspberry Pi 5-Kühler | 1 |  | 5,8 | 5,8 | 
 | Waveshare Gripper | 1 |  | 54,9 | 54,9 |
+| Waveshare DDSM115 - Motorcontroller Board | 1 | | 25,9 | 25,9 | 
+| Waveshare UGV Aufhängungsmodul | 4 | | 34,9 | 139,6 |
+| Conrad - Reifen | 1 | | 39,05 | 39,05 |
+| Conrad - Kleinteile | 1 | | 21,54 | 21,54 |
+| Reichelt - Kleinteile | 1 | | 10,70 | 10,7 |
+| Febrotec Federn | 1 | | 54,62 | 54,62 |
+| BBDINO Flüssigsilikon-Kautschuk | 1 | | 27,97 | 27,97 |
+| Siraya Tech Flex TPU Air | 1 | | 39,7 | 39,7 |
+| SSD für den Jeston | 1 | | 25,99 | 25,99 |
+| Adafruit-lsm6dsox-lis3mdl-imu | 1 | | 21,95 | 21,95 |
+
 
 
 
