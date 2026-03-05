@@ -92,7 +92,8 @@ For easy (network) communication between different components, we use the [Robot
 ## Back end (robot)
 The robot's computer itself runs software for sensor data (Video, Lidar data) and hardware control.
 
-The driving wheels and arm servos are implemented as ros2_control hardware interfaces for a diff_drive_controller and joint_trajectory_controller respectively.
+The driving wheels and arm servos are implemented as ros2_control hardware interfaces for a diff_drive_controller and joint_trajectory_controller respectively. 
+To control our gripper and robot arm in Cartesian space, we employ [inverse kinematics](https://github.com/wggRobotic/ros2-quac-inverse-kinematics) based on trigonometry. This allows us to calculate the necessary servo angles to reach any desired target position accurately.
 
 The lidar's scan results published by [Slamtec's programm](https://github.com/Slamtec/rplidar_ros/tree/ros2) for exactly that
 
