@@ -29,6 +29,8 @@ Our main robots and platforms are documented on separate pages:
 - [[QUAC – All-Terrain Crawler]]
 - [[SLAM Test Platform – "noname"]]
 
+In case of **RoboCup 2026 Incheon** we participate with [[QUAC – All-Terrain Crawler]]
+
 Each project page contains:
 - a short description and goals
 - hardware overview (mechanics, electronics, sensors)
