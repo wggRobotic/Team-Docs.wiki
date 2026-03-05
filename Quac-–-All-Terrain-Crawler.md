@@ -119,6 +119,9 @@ For autonomous navigation, we leverage the ROS2 [Nav2](https://docs.nav2.org/) s
 ## Front end (remote machine)
 The remote machine runs software for visualization, processing the sensor data, autonomous driving, generating maps and sending velocity commands to the robot
 
+### Teleoperation
+For teleoperated driving, we developed our own custom interface called [guiniverse](https://github.com/wggRobotic/guiniverse). Built on the [Dear ImGui](https://github.com/ocornut/imgui) framework, this GUI provides a lightweight and responsive control center, allowing for real-time monitoring and manual intervention whenever autonomous navigation is not required.
+
 ### Visualization
 The Robots state and Sensor Information is visualized in rviz2
 
