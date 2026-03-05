@@ -112,7 +112,7 @@ We detect foam cylinders and hazmat signs with custom yolo model we trained with
 Other Links:
 https://docs.nvidia.com/metropolis/deepstream/5.0DP/DeepStream_32_2019/index.html#page/DeepStream_Development_Guide/deepstream_app_config.3.2.html#wwpID0E0XB0HA
 
-## Autonomy
+### Autonomy
 For autonomous navigation, we leverage the ROS2 [Nav2](https://docs.nav2.org/) stack, while our approach to autonomous grasping involves a multi-stage pipeline: we use a YOLO model for real-time target detection, followed by a PID controller to precisely guide the end-effector toward the object.
 
 ## Front end (remote machine)
