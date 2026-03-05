@@ -87,7 +87,7 @@ All software related to this robot can be found [here](https://github.com/wggRob
 ## Architecture
 <img alt="Crawler drawio" src="https://github.com/user-attachments/assets/c5f3952b-98b5-4bf1-9817-21871ec05e99" />
 
-For easy (network) communication between different components, we use the [Robot Operating System 2 (ROS2)](https://docs.ros.org/en/jazzy/index.html) for everything except (depth) image transmission for performance reasons
+For easy (network) communication between different components, we use the [Robot Operating System 2 (ROS2)](https://docs.ros.org/en/jazzy/index.html) for everything except (depth) image transmission for performance reasons. To manage this ecosystem, we have adopted Docker for containerization. This move has effectively eliminated dependency conflicts through isolated environments and significantly streamlined our workflow, making the deployment of new development setups faster and more reliable than ever.
 
 ## Back end (robot)
 The robot's computer itself runs software for sensor data (Video, Lidar data) and hardware control.
