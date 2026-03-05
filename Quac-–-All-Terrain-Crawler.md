@@ -65,6 +65,15 @@ Custom built 20V-22V Battery Pack
 
 ## Wheel Motors
 ## Robotic arm
+
+Our robotic arm serves two purposes:
+ 
+**1. Dexterity**<br>
+For dexterity-involving tasks our arm is equipped with a gripper which can both press buttons (while closed) and grab objects up to mm. 
+
+**2. Camera agility**<br>
+With our arm and the two servos comes the possibility to change the camera angle vertically. This allows us to gather more information through video, e.g. to inspect QR-Codes from other perspectives. 
+
 ## Sensors
 ### Lidar
 
