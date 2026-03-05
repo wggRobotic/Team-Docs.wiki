@@ -132,17 +132,17 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Part | Quantiy | Buy Link | Price (€) | total (€) |
 |----------|----------|----------|----------|----------|
 | Nvidia Jetson orin nano developer kit, 8GB | 1  | https://www.berrybase.de/nvidia-jetson-orin-nano-developer-kit-8gb  | 319 (sponsored) | - |
-| Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  | 
+| Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 259,6 |
 | Waveshare ST3215 Servo | 3  | https://www.waveshare.com/product/robotics/motors-servos/servos/st3215-servo.htm  | 24 | 72 |
-| Waveshare Serial Bus Servo Driver Board | 1 | https://www.waveshare.com/product/bus-servo-adapter-a.htm |
-| Waveshare Industrial USB TO RS485 Bidirectional Converter | 1 | https://www.waveshare.com/product/usb-to-rs485-b.htm |
+| Waveshare Serial Bus Servo Driver Board | 1 | https://www.waveshare.com/product/bus-servo-adapter-a.htm | 5 |  5 |
+| Waveshare Industrial USB TO RS485 Bidirectional Converter | 1 | https://www.waveshare.com/product/usb-to-rs485-b.htm | 8 | 8 |
 | Matek BEC PRO 12s | 2 | https://www.premium-modellbau.de/matek-bec-pro-12s-9-55v-zu-5v/8v/12v-einstellbar-bec12s-pro | 25,9 | 51,8 |
-| Slamtec RPLIDAR A2M8 | 1 | https://www.amazon.de/-/en/Slamtec-Scanning-Obstacle-Avoidance-Navigation/dp/B07T8XHJ9X?th=1&psc=1 |
-| Intel RealSense D435 | 2 | https://www.mybotshop.de/Intel-RealSense-Depth-Camera-D435-Camera-Only_1 |
-
-
-
-
+| Slamtec RPLIDAR A2M8 | 1 | https://www.amazon.de/-/en/Slamtec-Scanning-Obstacle-Avoidance-Navigation/dp/B07T8XHJ9X?th=1&psc=1 | 279 | 279|
+| Intel RealSense D435 | 2 | https://www.mybotshop.de/Intel-RealSense-Depth-Camera-D435-Camera-Only_1 | 420 | 840 |
+| Waveshare Aluminium Case for Jetson Orin | 1 |  | 25 | 25 |
+| Raspberry Pi 5 8GB | 1 |  | 81,9 | 81,9 |
+| Raspberry Pi 5-Kühler | 1 |  | 5,8 | 5,8 | 
+| Waveshare Gripper | 1 |  | 54,9 | 54,9 |
 
 
 
