@@ -79,6 +79,7 @@ With our arm and the two servos comes the possibility to change the camera angle
 ### Lidar
 
 ### Video / Depth
+- Intel RealSense D435
 
 ### Thermal camera
 
