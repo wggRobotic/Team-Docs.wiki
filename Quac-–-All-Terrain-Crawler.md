@@ -71,15 +71,18 @@ With our arm and the two servos comes the possibility to change the camera angle
 
 
 # Hardware
+
+## Circuit 
+The hardware of our robot is wired as follows:
+<img alt="quac_circuit" src="https://github.com/user-attachments/assets/071bb2e9-490f-49e9-a7be-722e1d952da2" />
+
 ## Central computer
 
 Since one of the goals for the robot is it navigating and interacting with its surroundings autonomously, we decided to upgrade from our Raspberry Pi 5 to a [Jetson Orin Nano Developer Kit ](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/). 
 ## Battery Pack
 Custom built 20V-22V Battery Pack
 ## Power distrubution
-## Circuit 
-The hardware of our robot is wired as follows:
-<img alt="quac_circuit" src="https://github.com/user-attachments/assets/071bb2e9-490f-49e9-a7be-722e1d952da2" />
+
 
 
 ## Wheel Motors
