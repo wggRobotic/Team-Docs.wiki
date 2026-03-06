@@ -58,7 +58,7 @@ However, we are also experimenting with different types of wheels
 
 ## Arm
 
-Our robotic arm serves two purposes:
+Our simple robotic arm serves two purposes:
  
 **1. Dexterity**<br>
 For dexterity-involving tasks our arm is equipped with a gripper which can both press buttons (while closed) and grab objects with diameters up to 8cm. 
