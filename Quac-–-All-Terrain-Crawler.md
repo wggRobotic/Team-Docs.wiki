@@ -85,22 +85,22 @@ The hardware of our robot is wired as follows:
 ## Wheel Motors
 ## Robotic arm
 
-The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list); two for vertically angle movement, one to open/close the gripper. One [Intel RealSense camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) is mounted to the arm, as well as a [thermal camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) and a [magnetic field sensor](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors).
+The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list); two for vertically angle movement, one to open/close the gripper. One [camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) is mounted to the arm, as well as a [thermal camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) and a [magnetic field sensor](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors).
 
 
 ## Sensors
+### Video / Depth
+- [Intel RealSense D435](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
+### Lidar
+- [RPLIDAR A2M6](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
+### Thermal camera
+- [Waveshare MLX90640](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
 ### Magnetic field sensor
 We are currently using the [Hall Effect Sensor KY-035](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) for magnetic field detection. 
 ### IMU
 Our IMU [Adafruit-lsm6dsox-lis3mdl-imu](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) provides data such as
 - Accelerometer
 - Gyroscope 
-### Lidar
-
-### Video / Depth
-- Intel RealSense D435
-
-### Thermal camera
 
 # Software
 All software related to this robot can be found [here](https://github.com/wggRobotic/quac)
