@@ -48,7 +48,13 @@ The  wheel tires are a combination of
  - a tire insert 3d printed from TPU with a certain infill
  - an outer tire profile out of poured silicone
 
-This allows for extra suspension and grip on the driving terain
+This allows for extra suspension and grip on the driving terrain.
+However, we are also experimenting with different types of wheels
+
+<img src="https://github.com/user-attachments/assets/5bd4da99-4276-465a-abb8-3939b67bc06f" width="20%">
+<img alt="reifen" src="https://github.com/user-attachments/assets/beb7e121-d085-46f5-be03-505121daaa79" width="20%">
+<img src="https://github.com/user-attachments/assets/be708d55-bc29-4622-af43-195e2a1f61c7" width="20%">
+<img src="https://github.com/user-attachments/assets/c3123530-9f42-476d-b6f3-ce33e60f5345" width="20%"> 
 
 ## Arm
 
@@ -56,6 +62,7 @@ This allows for extra suspension and grip on the driving terain
 
 # Hardware
 ## Central computer
+
 Since one of the goals for the robot is it navigating and interacting with its surroundings autonomously, we decided to upgrade from our Raspberry Pi 5 to a [Jetson Orin Nano Developer Kit ](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/). 
 ## Battery Pack
 Custom built 20V-22V Battery Pack
