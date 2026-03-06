@@ -61,10 +61,13 @@ However, we are also experimenting with different types of wheels
 Our robotic arm serves two purposes:
  
 **1. Dexterity**<br>
-For dexterity-involving tasks our arm is equipped with a gripper which can both press buttons (while closed) and grab objects up to mm. 
+For dexterity-involving tasks our arm is equipped with a gripper which can both press buttons (while closed) and grab objects with diameters up to 8cm. 
 
 **2. Camera agility**<br>
 With our arm and the two servos comes the possibility to change the camera angle vertically. This allows us to gather more information through video, e.g. to inspect QR-Codes from other perspectives. 
+
+
+<img src="https://github.com/user-attachments/assets/83e65d95-9580-4a71-a188-91c5c308f598" width="30%">
 
 
 # Hardware
@@ -81,7 +84,17 @@ The hardware of our robot is wired as follows:
 
 ## Wheel Motors
 ## Robotic arm
+
+The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list); two for vertically angle movement, one to open/close the gripper. One [Intel RealSense camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) is mounted to the arm, as well as a thermal camera and a magnetic field sensor.
+
+
 ## Sensors
+### Magnetic field sensor
+We are currently using the [Hall Effect Sensor KY-035](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) for magnetic field detection. 
+### IMU
+Our IMU [Adafruit-lsm6dsox-lis3mdl-imu](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) provides data such as
+- Accelerometer
+- Gyroscope 
 ### Lidar
 
 ### Video / Depth
