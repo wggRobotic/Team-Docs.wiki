@@ -99,7 +99,7 @@ The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/
 ### Thermal camera
 - [Waveshare MLX90640](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
 ### Magnetic field sensor
-We are currently using the [Hall Effect Sensor KY-035](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) for magnetic field detection. 
+We are currently using the [Adafruit TLV493D](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) for magnetic field detection. 
 ### IMU
 Our IMU [Adafruit-lsm6dsox-lis3mdl-imu](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) provides data such as
 - Accelerometer
