@@ -79,13 +79,20 @@ The hardware of our robot is wired as follows:
 ## Central computer
 
 Since one of the goals for the robot is it navigating and interacting with its surroundings autonomously, we decided to upgrade from our Raspberry Pi 5 to a [Jetson Orin Nano Developer Kit ](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/). 
-## Battery Pack
-Custom built 20V-22V Battery Pack
-## Power distrubution
 
-
+## Power Management
+We use a custom built 21V Battery Pack, which the connects at a voltage of 
+- 21V directly to the wheel motors
+- 12V (BEC) to the jetson
+- 12V (BEC) to the arm servo board
 
 ## Wheel Motors
+We use the Waveshare [DDSM115 hub motors](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) because of their
+- compact design, no extra motor controllers needed
+- high weight -> low center of mass
+- high torque / quick braking
+They are controlled via RS485 bus
+
 ## Robotic arm
 
 The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list); two for vertically angle movement, one to open/close the gripper. One [camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) is mounted to the arm, as well as a [thermal camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) and a [magnetic field sensor](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors).
@@ -118,7 +125,7 @@ The robot's computer itself runs software for sensor data (Video, Lidar data) an
 The driving wheels and arm servos are implemented as ros2_control hardware interfaces for a diff_drive_controller and joint_trajectory_controller respectively. 
 To control our gripper and robot arm in Cartesian space, we employ [inverse kinematics](https://github.com/wggRobotic/ros2-quac-inverse-kinematics) based on trigonometry. This allows us to calculate the necessary servo angles to reach any desired target position accurately.
 
-The lidar's scan results published by [Slamtec's programm](https://github.com/Slamtec/rplidar_ros/tree/ros2) for exactly that
+The lidar's scan results are published by [Slamtec's rplidar_ros node](https://github.com/Slamtec/rplidar_ros/tree/ros2)
 
 Finally, the cameras' video streams are transmitted via GStreamer for optimal performance
 
