@@ -180,7 +180,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Matek BEC PRO 12s | 2 | https://www.premium-modellbau.de/matek-bec-pro-12s-9-55v-zu-5v/8v/12v-einstellbar-bec12s-pro | 25,9 | 51,8 |
 | Slamtec RPLIDAR A2M8 | 1 | https://www.amazon.de/-/en/Slamtec-Scanning-Obstacle-Avoidance-Navigation/dp/B07T8XHJ9X?th=1&psc=1 | 279 | 279|
 | Intel RealSense D435 | 2 | https://www.mybotshop.de/Intel-RealSense-Depth-Camera-D435-Camera-Only_1 | 420 | 840 |
-| Waveshare Aluminium Case for Jetson Orin | 1 | https://www.reichelt.de/de/de/shop/produkt/gehaeuse_fuer_jetson_nano_schwarz-313541?PROVID=2788&gad_source=1&gad_campaignid=18342381572&gbraid=0AAAAADwnxtYpkmSHTEdkYYmf0_XpmuU0R&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heh-TzISTKk2Ih7fdYkMHRbxLYN_hgW7ROHvy7vyn3whqkVFrPTvhQIaApLhEALw_wcB | 25 (sponsored) | - |
+| Waveshare Aluminium Case for Jetson Orin | 1 | https://www.reichelt.de/de/de/shop/produkt/<br>gehaeuse_fuer_jetson_nano_schwarz-313541?PROVID=2788&gad_source=1&gad_campaignid=18342381572&gbraid=0AAAAADwnxtYpkmSHTEdkYYmf0_XpmuU0R&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heh-TzISTKk2Ih7fdYkMHRbxLYN_hgW7ROHvy7vyn3whqkVFrPTvhQIaApLhEALw_wcB | 25 (sponsored) | - |
 | Raspberry Pi 5 8GB | 1 | https://www.berrybase.de/raspberry-pi-5-8gb-ram | 81,9 | 81,9 |
 | Raspberry Pi 5-Kühler | 1 | https://www.berrybase.de/raspberry-pi-active-cooler-luefter-fuer-raspberry-pi-5 | 5,8 | 5,8 | 
 | Waveshare Gripper | 1 | https://www.berrybase.de/waveshare-gripper-a-roboter-greifer-mit-st3215-bus-servo-0-80mm-greifweite-ttl-9-12-6v | 54,9 | 54,9 |
