@@ -169,8 +169,12 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Part | Quantiy | Buy Link | Price (€) | total (€) |
 |----------|----------|----------|----------|----------|
 | Nvidia Jetson orin nano developer kit, 8GB | 1  | https://www.berrybase.de/nvidia-jetson-orin-nano-developer-kit-8gb  | 319 (sponsored) | - |
+| Waveshare DDSM115 Hub Motor | 2  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 129,8 |
 | Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 259,6 |
-| Waveshare ST3215 Servo | 3  | https://www.waveshare.com/product/robotics/motors-servos/servos/st3215-servo.htm  | 24 | 72 |
+| Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  | 59,9 | 239,6 |
+| Waveshare ST3215 Servo | 6  | https://www.waveshare.com/product/robotics/motors-servos/servos/st3215-servo.htm  | 27,9 | 167,4 |
+| Waveshare ST3215 Servo | 2  | https://www.waveshare.com/product/robotics/motors-servos/servos/st3215-servo.htm  | 24,9 | 49,8 |
+| Waveshare ST3215 Servo | 2  | https://www.waveshare.com/product/robotics/motors-servos/servos/st3215-servo.htm  | 24 | 48 |
 | Waveshare Serial Bus Servo Driver Board | 1 | https://www.waveshare.com/product/bus-servo-adapter-a.htm | 5 |  5 |
 | Waveshare Industrial USB TO RS485 Bidirectional Converter | 1 | https://www.waveshare.com/product/usb-to-rs485-b.htm | 8 | 8 |
 | Matek BEC PRO 12s | 2 | https://www.premium-modellbau.de/matek-bec-pro-12s-9-55v-zu-5v/8v/12v-einstellbar-bec12s-pro | 25,9 | 51,8 |
@@ -189,7 +193,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | BBDINO Flüssigsilikon-Kautschuk | 1 | | 27,97 | 27,97 |
 | Siraya Tech Flex TPU Air | 1 | | 39,7 | 39,7 |
 | SSD für den Jeston | 1 | | 25,99 | 25,99 |
-| Adafruit-lsm6dsox-lis3mdl-imu | 1 | | 21,95 | 21,95 |
+| Adafruit-lsm6dsox-lis3mdl-imu | 1 | https://www.adafruit.com/product/4517?srsltid=AfmBOorXIfVJrmChdCS0vXRmOUXvFaiQ-IubVWnwsR_E1eizSFsx-Cxy | 21,95 | 21,95 |
 
 
 
