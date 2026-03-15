@@ -180,19 +180,19 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Matek BEC PRO 12s | 2 | https://www.premium-modellbau.de/matek-bec-pro-12s-9-55v-zu-5v/8v/12v-einstellbar-bec12s-pro | 25,9 | 51,8 |
 | Slamtec RPLIDAR A2M8 | 1 | https://www.amazon.de/-/en/Slamtec-Scanning-Obstacle-Avoidance-Navigation/dp/B07T8XHJ9X?th=1&psc=1 | 279 | 279|
 | Intel RealSense D435 | 2 | https://www.mybotshop.de/Intel-RealSense-Depth-Camera-D435-Camera-Only_1 | 420 | 840 |
-| Waveshare Aluminium Case for Jetson Orin | 1 |  | 25 (sponsored) | - |
-| Raspberry Pi 5 8GB | 1 |  | 81,9 | 81,9 |
-| Raspberry Pi 5-Kühler | 1 |  | 5,8 | 5,8 | 
-| Waveshare Gripper | 1 |  | 54,9 | 54,9 |
-| Waveshare DDSM115 - Motorcontroller Board | 1 | | 25,9 | 25,9 | 
-| Waveshare UGV Aufhängungsmodul | 4 | | 34,9 | 139,6 |
+| Waveshare Aluminium Case for Jetson Orin | 1 | https://www.reichelt.de/de/de/shop/produkt/gehaeuse_fuer_jetson_nano_schwarz-313541?PROVID=2788&gad_source=1&gad_campaignid=18342381572&gbraid=0AAAAADwnxtYpkmSHTEdkYYmf0_XpmuU0R&gclid=Cj0KCQjwsdnNBhC4ARIsAA_3heh-TzISTKk2Ih7fdYkMHRbxLYN_hgW7ROHvy7vyn3whqkVFrPTvhQIaApLhEALw_wcB | 25 (sponsored) | - |
+| Raspberry Pi 5 8GB | 1 | https://www.berrybase.de/raspberry-pi-5-8gb-ram | 81,9 | 81,9 |
+| Raspberry Pi 5-Kühler | 1 | https://www.berrybase.de/raspberry-pi-active-cooler-luefter-fuer-raspberry-pi-5 | 5,8 | 5,8 | 
+| Waveshare Gripper | 1 | https://www.berrybase.de/waveshare-gripper-a-roboter-greifer-mit-st3215-bus-servo-0-80mm-greifweite-ttl-9-12-6v | 54,9 | 54,9 |
+| Waveshare DDSM115 - Motorcontroller Board | 1 | https://www.berrybase.de/en/waveshare-ddsm-hub-motor-driver-board-esp32-fuer-ddsm-nabenmotoren-uart-type-c-2.4g-wifi-12-28v?srsltid=AfmBOooLsVJC24T4m4r0wj4HU_VNcJRu1r1xJas_3-GT5kxwa9dqGYAk | 25,9 | 25,9 | 
+| Waveshare UGV Aufhängungsmodul | 4 | https://www.berrybase.de/waveshare-ugv-aufhaengungsmodul-fuer-mobile-roboter-kompakte-federung-7-5kg-traglast?srsltid=AfmBOopN1TERihBx0NYU-BOC5tntAVp4ea9OsHyye_1u12ZuOeIkRDSY | 34,9 | 139,6 |
 | Conrad - Reifen | 1 | | 39,05 | 39,05 |
-| Conrad - Kleinteile | 1 | | 21,54 | 21,54 |
-| Reichelt - Kleinteile | 1 | | 10,70 | 10,7 |
-| Febrotec Federn | 1 | | 54,62 | 54,62 |
-| BBDINO Flüssigsilikon-Kautschuk | 1 | | 27,97 | 27,97 |
-| Siraya Tech Flex TPU Air | 1 | | 39,7 | 39,7 |
-| SSD für den Jeston | 1 | | 25,99 | 25,99 |
+| Conrad - Kleinteile | 1 | https://www.conrad.de/de/o/kleinteile-sortimente-1514011.html?refresh=true | 21,54 | 21,54 |
+| Reichelt - Kleinteile | 1 | https://www.reichelt.de/de/de/shop/kategorie/bauelemente-2875 | 10,70 | 10,7 |
+| Febrotec Federn | 1 | https://de.rubix.com/de/febrotec-federn/c-7206 | 54,62 | 54,62 |
+| BBDINO Flüssigsilikon-Kautschuk | 1 | https://www.amazon.de/BBDINO-Fl%C3%BCssigsilikon-Kautschuk-Formherstellungssilikon-1100g-Formsilikon/dp/B0DN68VPFJ?th=1 | 27,97 | 27,97 |
+| Siraya Tech Flex TPU Air | 1 | https://www.3dprima.com/de/filament-resin/hersteller/siraya-tech/siraya-tech-tpu-air_32752_17676 | 39,7 | 39,7 |
+| SSD für den Jetson | 1 | https://de.aliexpress.com/i/33046387409.html | 25,99 | 25,99 |
 | Adafruit-lsm6dsox-lis3mdl-imu | 1 | https://www.adafruit.com/product/4517?srsltid=AfmBOorXIfVJrmChdCS0vXRmOUXvFaiQ-IubVWnwsR_E1eizSFsx-Cxy | 21,95 | 21,95 |
 
 
