@@ -195,7 +195,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | SSD für den Jetson | 1 | https://de.aliexpress.com/i/33046387409.html | 25,99 | 25,99 |
 | Adafruit-lsm6dsox-lis3mdl-imu | 1 | https://www.adafruit.com/product/4517?srsltid=AfmBOorXIfVJrmChdCS0vXRmOUXvFaiQ-IubVWnwsR_E1eizSFsx-Cxy | 21,95 | 21,95 |
 | Hall sensor KY-035 | 1 |https://www.az-delivery.de/products/copy-of-hall-sensor-modul-analog?srsltid=AfmBOopLQ1Kp87HbbisZb0EV4HktuJrl_mdSntgn1pjo01PtCtisHkoO | 4,5 | 4,5 |
-
+|  |  |  |  | 2.632,12 |
 
 
 
