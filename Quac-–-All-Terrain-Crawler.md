@@ -167,7 +167,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 # Part List
 
 | Part | Quantiy | Buy Link | Price (€) | total (€) |
-|----------|----------|----------|----------|----------|
+|----------|----------|----|----------|----------|
 | Nvidia Jetson orin nano developer kit, 8GB | 1  | https://www.berrybase.de/nvidia-jetson-orin-nano-developer-kit-8gb  | 319 (sponsored) | - |
 | Waveshare DDSM115 Hub Motor | 2  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 129,8 |
 | Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 259,6 |
