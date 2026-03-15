@@ -186,7 +186,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | Waveshare Gripper | 1 | https://www.berrybase.de/waveshare-gripper-a-roboter-greifer-mit-st3215-bus-servo-0-80mm-greifweite-ttl-9-12-6v | 54,9 | 54,9 |
 | Waveshare DDSM115 - Motorcontroller Board | 1 | https://www.berrybase.de/en/waveshare-ddsm-hub-motor-driver-board-esp32-fuer-ddsm-nabenmotoren-uart-type-c-2.4g-wifi-12-28v?srsltid=AfmBOooLsVJC24T4m4r0wj4HU_VNcJRu1r1xJas_3-GT5kxwa9dqGYAk | 25,9 | 25,9 | 
 | Waveshare UGV Aufhängungsmodul | 4 | https://www.berrybase.de/waveshare-ugv-aufhaengungsmodul-fuer-mobile-roboter-kompakte-federung-7-5kg-traglast?srsltid=AfmBOopN1TERihBx0NYU-BOC5tntAVp4ea9OsHyye_1u12ZuOeIkRDSY | 34,9 | 139,6 |
-| Conrad - Reifen | 1 | | 39,05 | 39,05 |
+| Conrad - Reifen | 2 | https://www.conrad.de/de/p/absima-1-10-universal-offroad-raederset-schwarz-2-stueck-3404458.html?searchType=SearchRedirect | 39,05 | 39,05 |
 | Conrad - Kleinteile | 1 | https://www.conrad.de/de/o/kleinteile-sortimente-1514011.html?refresh=true | 21,54 | 21,54 |
 | Reichelt - Kleinteile | 1 | https://www.reichelt.de/de/de/shop/kategorie/bauelemente-2875 | 10,70 | 10,7 |
 | Febrotec Federn | 1 | https://de.rubix.com/de/febrotec-federn/c-7206 | 54,62 | 54,62 |
