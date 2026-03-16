@@ -167,7 +167,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 # Part List
 
 | Part | Quantiy | Buy Link | Price (€) | total (€) |
-|----------|----------|----|----------|----------|
+|----------|----------|-----------|----------|----------|
 | Nvidia Jetson orin nano developer kit, 8GB | 1  | https://www.berrybase.de/nvidia-jetson-orin-nano-developer-kit-8gb  | 319 (sponsored) | - |
 | Waveshare DDSM115 Hub Motor | 2  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 129,8 |
 | Waveshare DDSM115 Hub Motor | 4  | https://www.waveshare.com/ddsm115.htm  | 64,9 | 259,6 |
@@ -195,6 +195,17 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | SSD für den Jetson | 1 | https://de.aliexpress.com/i/33046387409.html | 25,99 | 25,99 |
 | Adafruit-lsm6dsox-lis3mdl-imu | 1 | https://www.adafruit.com/product/4517?srsltid=AfmBOorXIfVJrmChdCS0vXRmOUXvFaiQ-IubVWnwsR_E1eizSFsx-Cxy | 21,95 | 21,95 |
 | Hall sensor KY-035 | 1 |https://www.az-delivery.de/products/copy-of-hall-sensor-modul-analog?srsltid=AfmBOopLQ1Kp87HbbisZb0EV4HktuJrl_mdSntgn1pjo01PtCtisHkoO | 4,5 | 4,5 |
+| Schrauben divers | 1 | | 29,4 | 29,4 |
+| Alu-Profile | 1 | | 24,21 | 24,21 |
+| Schrauben divers | 1 | | 16,93 | 16,93 |
+| Baumaterial - Pacours Elemente | 1 | | 63,06 | 63,06 |
+| Waveshare ST3025 Servo | 1 | | 89,85 | 89,85 |
+| Adafruit Tlv493d  | 1 | | 12,98 | 12,98 |
+| Adafruit Qwiic/Stemma QT 5 Port Hub | 1 | | 9,99 | 9,99 |
+| 12C Qwiic Stemma QT Kabel-Kit | 1 | | 10,99 | 10,99 |
+| PCB (JLCPCB) | 1 | | 48,81 | 48,81 |
+| PCB-Komponenten (Reichelt) | 1 | | 20,82 | 20,82 |
+| Einhell Kapp-Gehrungssäge | 1 | | 74,99 (sponsored) | - |
 |  |  |  |  | 2.632,12 |
 
 
