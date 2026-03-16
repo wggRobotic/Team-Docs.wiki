@@ -206,7 +206,7 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | PCB (JLCPCB) | 1 | | 48,81 | 48,81 |
 | PCB-Komponenten (Reichelt) | 1 | | 20,82 | 20,82 |
 | Einhell Kapp-Gehrungssäge | 1 | | 74,99 (sponsored) | - |
-|  |  |  |  | 2.632,12 |
+|  |  |  |  | 2.959,16 |
 
 
 
