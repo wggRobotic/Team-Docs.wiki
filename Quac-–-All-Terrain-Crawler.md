@@ -100,7 +100,7 @@ The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/
 
 ## Sensors
 ### Video / Depth
-- [Intel RealSense D435](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
+We use two [Intel RealSense D435](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) cameras, one mounted to the robotic arm facing forward and one behind the lidar facing backwards. These can stream both video and depth in 640x480 at 30fps. They are connected to the jetson via USB-C to USB-A cables.
 ### Lidar
 - [RPLIDAR A2M6](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
 ### Thermal camera
@@ -115,7 +115,7 @@ Our IMU [Adafruit-lsm6dsox-lis3mdl-imu](https://github.com/wggRobotic/Team-Docs/
 # Software
 All software related to this robot can be found [here](https://github.com/wggRobotic/quac)
 ## Architecture
-<img alt="Crawler drawio" src="https://github.com/user-attachments/assets/c5f3952b-98b5-4bf1-9817-21871ec05e99" />
+![Crawler drawio](https://github.com/user-attachments/assets/c5f3952b-98b5-4bf1-9817-21871ec05e99)
 
 For easy (network) communication between different components, we use the [Robot Operating System 2 (ROS2)](https://docs.ros.org/en/jazzy/index.html) for everything except (depth) image transmission for performance reasons. To manage this ecosystem, we have adopted [Docker](https://www.docker.com/) for containerization. This move has effectively eliminated dependency conflicts through isolated environments and significantly streamlined our workflow, making the deployment of new development setups faster and more reliable than ever.
 
@@ -127,7 +127,9 @@ To control our gripper and robot arm in Cartesian space, we employ [inverse kine
 
 The lidar's scan results are published by [Slamtec's rplidar_ros node](https://github.com/Slamtec/rplidar_ros/tree/ros2)
 
-Finally, the cameras' video streams are transmitted via GStreamer for optimal performance
+
+### Video Pipeline
+After the frames are received with the [RealSense SDK 2.0](https://github.com/realsenseai/librealsense), they are fed into a [GStreamer](https://gstreamer.freedesktop.org/) pipeline for processing via appsrc. One branch of the pipeline then undergoes H.264 compression and is then streamed with an UDP Multicast server. The other branches of both pipelines are combind into one with nvstreammux, before nvinfer run object detection on it. The results are the retreived via appsink.
 
 ### Object detection
 We detect foam cylinders and hazmat signs with custom yolo model we trained with [ultralytics](https://docs.ultralytics.com/modes/train/#multi-gpu-training). The version is mostly important for performance, not for compatibility (at least for the newer ones). These are run in [NVIDIA DeepStream](https://catalog.ngc.nvidia.com/orgs/nvidia/collections/deepstream_sdk) with the [ultralytics yolo integration](https://docs.ultralytics.com/guides/deepstream-nvidia-jetson/) with TensorRT
