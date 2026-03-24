@@ -30,7 +30,7 @@ Dalea focuses on taking care of the logistics and organizes the TDP. She is also
 Fiona’s focused on the logistics as well and she handles the TDP and overlooks the whole Team together with Dalea. If help is needed with the hardware, she lends a hand. 
 
 - **Lino Odenbach**:
-Lino’s job is to work on the hardware with Florian Schäff and constructing the robot.
+Lino’s job is to work on the hardware with Florian Schäff and constructing the robot. Besides that he works in cooperation with Dalea, on the corporate design.
 
 - **Christopher Zech**:
 Since he is quite talented and interested in math and programming, he focuses on all the informatics and mathematical aspects as well as programming and the software. He works closely together with Jonas.
