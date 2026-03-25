@@ -46,7 +46,6 @@ Our chassis is made out of
  - Aluminum profiles bought of the Internet
  - thin wooden plates cut by our laser cutter for prototyping
 ## Wheels
-### Material
 Grip is a critical requirement for our driving performance, but since there are no commercially available tires that fit our motors [DDSM115 hub motors](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#wheel-motors) , we had to develop our own custom solution.
 
 Our current wheel and tire design consists of a hybrid system:
