@@ -2,13 +2,11 @@
 
 QUAC (**QU**ad-wheel **A**ll-terrain **C**rawler) is a compact and robust four-wheel rescue robot designed for rough terrain and autonomous operations in the [RoboCup RMRC league](https://github.com/wggRobotic/Team-Docs/wiki/Competitions#robocup---rapidly-manufactured-robot-challenge).
 
-QUAC is intended to be robust, easy-to-maintain robot for students: mechanics, electronics and software can be accessed and modified easily and quickly, making it ideal for experimenting with new drive concepts, sensor setups and autonomous navigation strategies.
+QUAC is meant to easily maintainable for students: mechanics, electronics and software can be accessed and modified easily and quickly, making it ideal for experimenting with new drive concepts, sensor setups and autonomous navigation strategies.
 
-We participate with tis robot at **RoboCup 2026 Incheon**. However, the robot is still under development, so further changes may be made.
+With this robot, we will participate **RoboCup 2026 Incheon**. However, the robot is still under development, so further changes may be made.
 
 <img width="761" height="656" alt="image" src="https://github.com/user-attachments/assets/7ada250f-c631-41d3-bf23-b7cb9d6ace59" />
-
-https://github.com/user-attachments/assets/9bc54b41-1b58-4f63-86b1-dafbe2ec1d4e
 
 ## Goals and Requirements
 We started working on this robot to participate in the RMRC League of the 2026 Robocup in Incheon, South Korea. The obstacle courses include the following challenges
@@ -33,8 +31,6 @@ Because autonomous conquering of the parkour was the main goal, we all agreed th
 All parts are designed and assembled in Autodesk Fusion CAD Software. 
 
 <img src="https://github.com/user-attachments/assets/bb323e08-f58d-4497-82e3-83ba6895eac4" width="50%">
-<img src="https://github.com/user-attachments/assets/fdf07d85-dcc0-4096-af9c-986b5242d5b4" width="40%">
-
 
 # Structure
 ## Chassis
@@ -219,6 +215,12 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 | PCB-Komponenten (Reichelt) | 1 | | 20,82 | 20,82 |
 | Einhell Kapp-Gehrungssäge | 1 | | 74,99 (sponsored) | - |
 |  |  |  |  | 2.959,16 |
+
+# Gallery and Videos
+
+https://github.com/user-attachments/assets/9bc54b41-1b58-4f63-86b1-dafbe2ec1d4e
+
+<img src="https://github.com/user-attachments/assets/fdf07d85-dcc0-4096-af9c-986b5242d5b4" width="40%">
 
 
 
