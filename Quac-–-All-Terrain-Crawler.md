@@ -4,7 +4,7 @@ QUAC (**QU**ad-wheel **A**ll-terrain **C**rawler) is a compact and robust four-w
 
 QUAC is intended to be robust, easy-to-maintain robot for students: mechanics, electronics and software can be accessed and modified easily and quickly, making it ideal for experimenting with new drive concepts, sensor setups and autonomous navigation strategies.
 
-In case of **RoboCup 2026 Incheon** we participate with this robot. However, the robot is still under development, so further changes may be made.
+We participate with tis robot at **RoboCup 2026 Incheon**. However, the robot is still under development, so further changes may be made.
 
 https://github.com/user-attachments/assets/9bc54b41-1b58-4f63-86b1-dafbe2ec1d4e
 
