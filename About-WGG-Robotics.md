@@ -109,9 +109,9 @@ This wiki is our place to collect that experience and make it easier for new stu
 
 We want to be:
 
-- **transparent** – so others can see how we build and program our robots  
-- **helpful** – so other student teams and schools can learn from our ideas and mistakes  
-- **open** – because we believe knowledge grows when it is shared  
+- **transparent** – we want to share our process of building and programming our robots  
+- **helpful** – we want to give other student teams and schools the opportunity to learn from our ideas and mistakes  
+- **open** – we believe knowledge grows when it is shared  
 
 Many of our repositories are public, and this wiki is written in a way that students, teachers and interested partners can understand.
 
