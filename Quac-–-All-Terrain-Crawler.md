@@ -44,17 +44,23 @@ Our chassis is made out of
 ## Wheels
 Grip is a critical requirement for our driving performance, but since there are no commercially available tires that fit our motors [DDSM115 hub motors](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#wheel-motors) , we had to develop our own custom solution.
 
-Our current wheel and tire design consists of a hybrid system:
+Our current design uses the [Absima 1:10 Universal-Offroad Räderset](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#wheel-motors) wheel tires with a rim designed by us
 
+<img alt="reifen" src="https://github.com/user-attachments/assets/beb7e121-d085-46f5-be03-505121daaa79" width="20%">
+<br>
+<br>
+
+Here are some other configurations we've tried before. 
+
+<img src="https://github.com/user-attachments/assets/5bd4da99-4276-465a-abb8-3939b67bc06f" width="20%">
+<img src="https://github.com/user-attachments/assets/be708d55-bc29-4622-af43-195e2a1f61c7" width="20%">
+<img src="https://github.com/user-attachments/assets/c3123530-9f42-476d-b6f3-ce33e60f5345" width="20%"> 
+
+The first one specifically consists of:
 - a 3D-printed TPU tire insert with adjustable infill, allowing us to fine-tune flexibility and damping
 - an outer tire layer made from poured silicone, providing enhanced traction on various terrains
 
-This combination offers improved suspension characteristics and significantly better grip. At the same time, we continue to experiment with alternative wheel designs to further optimize performance.
 
-<img src="https://github.com/user-attachments/assets/5bd4da99-4276-465a-abb8-3939b67bc06f" width="20%">
-<img alt="reifen" src="https://github.com/user-attachments/assets/beb7e121-d085-46f5-be03-505121daaa79" width="20%">
-<img src="https://github.com/user-attachments/assets/be708d55-bc29-4622-af43-195e2a1f61c7" width="20%">
-<img src="https://github.com/user-attachments/assets/c3123530-9f42-476d-b6f3-ce33e60f5345" width="20%"> 
 
 ## Arm
 
@@ -108,7 +114,7 @@ The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/
 ### Video / Depth
 We use two [Intel RealSense D435](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) cameras, one mounted to the robotic arm facing forward and one behind the lidar facing backwards. These can stream both video and depth in 640x480 at 30fps. They are connected to the jetson via USB-C to USB-A cables.
 ### Lidar
-- [RPLIDAR A2M6](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
+- [RPLIDAR A2M8](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
 ### Thermal camera
 - [Waveshare MLX90640](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list)
 ### Magnetic field sensor
