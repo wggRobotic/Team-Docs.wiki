@@ -33,7 +33,8 @@ Because autonomous conquering of the parkour was the main goal, we all agreed th
 
 All parts are designed and assembled in Autodesk Fusion CAD Software. 
 
-<img src="https://github.com/user-attachments/assets/bb323e08-f58d-4497-82e3-83ba6895eac4" width="50%">
+<img src="https://github.com/user-attachments/assets/bb323e08-f58d-4497-82e3-83ba6895eac4" width="45%">
+<img src="https://github.com/user-attachments/assets/f8df1242-3aa4-4a34-b4a5-b39910a5e8c2" width="50%">
 
 # Structure
 ## Chassis
