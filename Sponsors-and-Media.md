@@ -32,7 +32,6 @@ If you are interested in supporting WGG Robotics, please contact us at **robotik
 <img width="209" height="80" alt="Eduart" src="https://github.com/user-attachments/assets/18eeb707-d68c-4a9e-be43-5375195d0d3c" />
 <img width="326" height="80" alt="TH Nuernberg" src="https://github.com/user-attachments/assets/14dcb114-26f0-4e10-9328-fe5dd9ea30eb" />
 <img width="402" height="80" alt="Faulhaber" src="https://github.com/user-attachments/assets/5b496453-b411-441f-a86c-b7ee31c4953f" />
-<img width="201" height="80" alt="würth" src="https://github.com/user-attachments/assets/113931ae-0655-48e0-9bd2-109944e2f561" />
 <img width="152" height="80" alt="Dehn" src="https://github.com/user-attachments/assets/69840b9c-d9bc-4bf5-95da-11b98a54031a" />
 <img width="256" height="80" alt="Raiffeisenbank" src="https://github.com/user-attachments/assets/0f46456a-ec16-49f8-beaa-a71978165b06" />
 <img width="171" height="80" alt="IMG_2761" src="https://github.com/user-attachments/assets/db5e17e9-019e-4344-bd8c-7a74507e79d4" />
