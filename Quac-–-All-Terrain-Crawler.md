@@ -6,6 +6,8 @@ QUAC is intended to be robust, easy-to-maintain robot for students: mechanics, e
 
 We participate with tis robot at **RoboCup 2026 Incheon**. However, the robot is still under development, so further changes may be made.
 
+<img width="761" height="656" alt="image" src="https://github.com/user-attachments/assets/7ada250f-c631-41d3-bf23-b7cb9d6ace59" />
+
 https://github.com/user-attachments/assets/9bc54b41-1b58-4f63-86b1-dafbe2ec1d4e
 
 ## Goals and Requirements
