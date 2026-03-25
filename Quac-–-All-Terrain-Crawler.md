@@ -47,12 +47,14 @@ Our chassis is made out of
  - thin wooden plates cut by our laser cutter for prototyping
 ## Wheels
 ### Material
-The  wheel tires are a combination of
- - a tire insert 3d printed from TPU with a certain infill
- - an outer tire profile out of poured silicone
+Grip is a critical requirement for our driving performance, but since there are no commercially available tires that fit our motors [DDSM115 hub motors](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#wheel-motors) , we had to develop our own custom solution.
 
-This allows for extra suspension and grip on the driving terrain.
-However, we are also experimenting with different types of wheels
+Our current wheel and tire design consists of a hybrid system:
+
+- a 3D-printed TPU tire insert with adjustable infill, allowing us to fine-tune flexibility and damping
+- an outer tire layer made from poured silicone, providing enhanced traction on various terrains
+
+This combination offers improved suspension characteristics and significantly better grip. At the same time, we continue to experiment with alternative wheel designs to further optimize performance.
 
 <img src="https://github.com/user-attachments/assets/5bd4da99-4276-465a-abb8-3939b67bc06f" width="20%">
 <img alt="reifen" src="https://github.com/user-attachments/assets/beb7e121-d085-46f5-be03-505121daaa79" width="20%">
@@ -76,7 +78,7 @@ With our arm and the two servos comes the possibility to change the camera angle
 # Hardware
 
 ## Circuit 
-The hardware of our robot is wired as follows:
+The hardware of our robot is wired as presented here:
 <img alt="quac_circuit" src="https://github.com/user-attachments/assets/071bb2e9-490f-49e9-a7be-722e1d952da2" />
 
 ## Central computer
