@@ -1,7 +1,3 @@
-# For the software repository, click [here](https://github.com/wggRobotic/quac)
-
-# About
-
 ## Introduction
 
 QUAC (**QU**ad-wheel **A**ll-terrain **C**rawler) is a compact and robust four-wheel rescue robot designed for rough terrain and autonomous operations in the [RoboCup RMRC league](https://github.com/wggRobotic/Team-Docs/wiki/Competitions#robocup---rapidly-manufactured-robot-challenge).
