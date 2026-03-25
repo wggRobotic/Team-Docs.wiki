@@ -4,6 +4,7 @@ Welcome to the documentation wiki of **WGG Robotics**, the student robotics team
 
 Here we collect all important information about our **robots**, **projects**, **competitions** and **technical documentation**.
 
+You can navigate this wiki either using the tabs on the right-hand side or by following the links provided within the sections below.
 ---
 
 ## 1. About WGG Robotics
