@@ -96,9 +96,11 @@ For better cable management we designed our own PCB:
 ## Wheel Motors
 We use the Waveshare [DDSM115 hub motors](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) because of their
 - compact design, no extra motor controllers needed
-- high weight -> low center of mass
-- high torque / quick braking
+- high weight -> low center of mass (whole robot)
+- high torque / quick braking <br> 
+
 They are controlled via RS485 bus
+<img width="40%" alt="waveshare ddsm115" src="https://github.com/user-attachments/assets/db67ce3c-98ce-4eeb-9ac3-90a30ea6d448" />
 
 ## Robotic arm
 
