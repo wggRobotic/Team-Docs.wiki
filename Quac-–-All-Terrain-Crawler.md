@@ -44,7 +44,7 @@ Our chassis is made out of
 
  - 3d printed parts printed by our 3d Printer
  - Aluminum profiles bought of the Internet
- - thin wooden plates cut by our laser cutter
+ - thin wooden plates cut by our laser cutter for prototyping
 ## Wheels
 ### Material
 The  wheel tires are a combination of
