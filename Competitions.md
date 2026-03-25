@@ -76,4 +76,5 @@ We plan to participate in the RoboCup Incheon 2026 with our newest robot, [QUAC]
 ## P-Seminar Award 2025 Bavaria (Munich)
 ![P-SeminarVerleihung](https://github.com/user-attachments/assets/e43775c4-c849-4cbf-bd23-3e7f502319eb)
 
-
+## school's open day 2026
+![20251022_115230000_iOS](https://github.com/user-attachments/assets/cef05dd1-847c-448d-99a4-95aef5debc10)
