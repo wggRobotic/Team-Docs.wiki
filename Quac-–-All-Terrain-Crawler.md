@@ -100,6 +100,7 @@ We use the Waveshare [DDSM115 hub motors](https://github.com/wggRobotic/Team-Doc
 - high torque / quick braking <br> 
 
 They are controlled via RS485 bus
+
 <img width="40%" alt="waveshare ddsm115" src="https://github.com/user-attachments/assets/db67ce3c-98ce-4eeb-9ac3-90a30ea6d448" />
 
 ## Robotic arm
