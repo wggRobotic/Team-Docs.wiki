@@ -28,16 +28,19 @@ If you are interested in supporting WGG Robotics, please contact us at **robotik
 ---
 
 
-<img width="503" height="80" alt="Siemens_AG" src="https://github.com/user-attachments/assets/17bdaa7b-56f8-4d31-bdab-8954016f60ef" />
-<img width="209" height="80" alt="Eduart" src="https://github.com/user-attachments/assets/18eeb707-d68c-4a9e-be43-5375195d0d3c" />
-<img width="326" height="80" alt="TH Nuernberg" src="https://github.com/user-attachments/assets/14dcb114-26f0-4e10-9328-fe5dd9ea30eb" />
-<img width="402" height="80" alt="Faulhaber" src="https://github.com/user-attachments/assets/5b496453-b411-441f-a86c-b7ee31c4953f" />
-<img width="152" height="80" alt="Dehn" src="https://github.com/user-attachments/assets/69840b9c-d9bc-4bf5-95da-11b98a54031a" />
-<img width="256" height="80" alt="Raiffeisenbank" src="https://github.com/user-attachments/assets/0f46456a-ec16-49f8-beaa-a71978165b06" />
-<img width="171" height="80" alt="IMG_2761" src="https://github.com/user-attachments/assets/db5e17e9-019e-4344-bd8c-7a74507e79d4" />
-<img width="150" height="80" alt="IMG_2762" src="https://github.com/user-attachments/assets/50a055fb-639a-42c5-84fe-e8d8a9071403" />
+[<img width="503" height="80" alt="Siemens_AG" src="https://github.com/user-attachments/assets/17bdaa7b-56f8-4d31-bdab-8954016f60ef" />](https://www.siemens.com/de/de.html)
+[<img width="209" height="80" alt="Eduart" src="https://github.com/user-attachments/assets/18eeb707-d68c-4a9e-be43-5375195d0d3c" />](https://www.eduart-robotik.com/)
+[<img width="326" height="80" alt="TH Nuernberg" src="https://github.com/user-attachments/assets/14dcb114-26f0-4e10-9328-fe5dd9ea30eb" />](https://www.th-nuernberg.de/)
+[<img width="402" height="80" alt="Faulhaber" src="https://github.com/user-attachments/assets/5b496453-b411-441f-a86c-b7ee31c4953f" />](https://www.faulhaber.com/de/ueber-uns/standorte/dr-fritz-faulhaber-gmbh-co-kg-de/)
+[<img width="152" height="80" alt="Dehn" src="https://github.com/user-attachments/assets/69840b9c-d9bc-4bf5-95da-11b98a54031a" />](https://www.dehn.de/de)
+[<img width="256" height="80" alt="Raiffeisenbank" src="https://github.com/user-attachments/assets/0f46456a-ec16-49f8-beaa-a71978165b06" />](https://www.raiba-neumarkt-opf.de/startseite.html)
+[<img width="147" height="80" alt="logo" src="https://github.com/user-attachments/assets/f871d7fd-87cf-417f-bf9b-79b17e912b25" />](https://www.nxtgn.de/)
+[<img width="73" height="80" alt="Landkreis_Wappen" src="https://github.com/user-attachments/assets/51d1e08c-660e-41ea-8841-1c836c26243d" />](https://www.landkreis-neumarkt.de/)
+[<img width="371" height="80" alt="Logo_Neumarkt" src="https://github.com/user-attachments/assets/a4aaf989-07d5-4b15-9449-04d2d4e13a54" />](https://www.neumarkt.de/)
+[<img width="227" height="80" alt="Regina" src="https://github.com/user-attachments/assets/9bdb2c37-de44-4bdf-9d17-3a1a14c6349c" />](https://www.reginagmbh.de/)
 
-![IMG_2763](https://github.com/user-attachments/assets/3b4fe5de-e7e0-4284-867e-439b8f4869e9)
+
+
 
 ---
 ### Press & Media Coverage
