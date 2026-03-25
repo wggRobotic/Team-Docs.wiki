@@ -90,6 +90,9 @@ We use a custom built 21V Battery Pack, which the connects at a voltage of
 - 12V (BEC) to the jetson
 - 12V (BEC) to the arm servo board
 
+For better cable management we designed our own PCB:
+<img width="80%" alt="crawler_platine" src="https://github.com/user-attachments/assets/f2e36fa1-0485-4fb0-8407-2bb2f760a1b8" />
+
 ## Wheel Motors
 We use the Waveshare [DDSM115 hub motors](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list) because of their
 - compact design, no extra motor controllers needed
