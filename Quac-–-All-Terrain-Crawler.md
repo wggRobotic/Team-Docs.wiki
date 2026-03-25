@@ -23,7 +23,7 @@ We started working on this robot to participate in the RMRC League of the 2026 R
 
 Further more, everything done autonomous would give quadruple the points, which quickly became our main focus.
 
-<img width="70%" alt="crawler_pp" src="https://github.com/user-attachments/assets/9030c91f-5fdc-42fd-a2da-3f830a40f35d" />
+<img width="90%" alt="crawler_pp" src="https://github.com/user-attachments/assets/9030c91f-5fdc-42fd-a2da-3f830a40f35d" />
 
 
 ## Designing Process
