@@ -1,3 +1,6 @@
+<img width="45%" alt="crawler" src="https://github.com/user-attachments/assets/ebefe878-8e80-49b0-a117-7915ed13edad" />
+<img width="40%" alt="crawler-technical-drawing" src="https://github.com/user-attachments/assets/7ada250f-c631-41d3-bf23-b7cb9d6ace59" />
+
 ## Introduction
 
 QUAC (**QU**ad-wheel **A**ll-terrain **C**rawler) is a compact and robust four-wheel rescue robot designed for rough terrain and autonomous operations in the [RoboCup RMRC league](https://github.com/wggRobotic/Team-Docs/wiki/Competitions#robocup---rapidly-manufactured-robot-challenge).
@@ -6,8 +9,7 @@ QUAC is meant to easily maintainable for students: mechanics, electronics and so
 
 With this robot, we will participate **RoboCup 2026 Incheon**. However, the robot is still under development, so further changes may be made.
 
-<img width="45%" alt="crawler" src="https://github.com/user-attachments/assets/ebefe878-8e80-49b0-a117-7915ed13edad" />
-<img width="40%" alt="crawler-technical-drawing" src="https://github.com/user-attachments/assets/7ada250f-c631-41d3-bf23-b7cb9d6ace59" />
+
 
 ## Goals and Requirements
 We started working on this robot to participate in the RMRC League of the 2026 Robocup in Incheon, South Korea. The obstacle courses include the following challenges
