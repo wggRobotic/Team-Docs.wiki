@@ -63,7 +63,7 @@ We usually work in small **sub-teams**, for example:
 - **Software & Control** – microcontrollers, ROS 2, control algorithms, simulation  
 - **Documentation & Media** – writing guides, taking photos, maintaining this wiki  
 
-Students often change roles over time to learn new skills and understand the robot as a whole.
+To plan our project properly, we used a Kanban board based on the Scrum method. Using this technique, we were able to allocate different tasks quickly and organise them according to our interests and strengths. As each thematic field is assigned to multiple members, everyone has the opportunity to discuss a problem or request assistance if needed. Students often change roles over time in order to learn new skills and gain an understanding of the robot as a whole. 
 
 ![IMG_5054](https://github.com/user-attachments/assets/432f2cd2-5e96-4c71-b23b-0701083c8d02)
 
