@@ -47,9 +47,13 @@ In March 2025, Nuremberg had the chance to host the entire German Open competiti
 
 Since changing to a project seminar in the 2024/25 school year, our group has grown significantly. Thanks to our excellent teamwork, achievements and project management, we are proud to announce that we have won the ‘Best Project Seminar’ award in our region, Oberpfalz, and in Bavaria as a whole.
 
+In summer, shortly before summer vacations, our school hosted the traditional summer festival, where we also had the chance to presentate our group as well as the procekt itself. Furthermore, children had the opportunity to control our robo dog Idefix.
+
 ### 2026
 
 On Tuesday 24th February 2026, we took part in the ‘Jugend Forscht’ competition and can even report two successes: Christopher Zech won second prize for his project on ‘Autonomous Robot Navigation Using Sensor Data – Rescue AI’, while Jonas Nicklas took first prize, thereby winning the regional competition. He focused on the design and construction of a quadrupet robot. In addition, both received a special prize in the form of a magazine subscription.
+
+Saturday, 21th March 2026, we represendet our school at our school's open day for new students, their families as well as interested people. Once again, children could try their hand at controlling the robot.
 
 ### 2026 RoboCup Incheon
 We plan to participate in the RoboCup Incheon 2026 with our newest robot, [QUAC](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler).
