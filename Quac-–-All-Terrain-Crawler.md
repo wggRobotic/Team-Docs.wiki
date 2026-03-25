@@ -85,7 +85,7 @@ The hardware of our robot is wired as presented here:
 Since one of the goals for the robot is it navigating and interacting with its surroundings autonomously, we decided to upgrade from our Raspberry Pi 5 to a [Jetson Orin Nano Developer Kit ](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/). 
 
 ## Power Management
-We use a custom built 21V Battery Pack, which the connects at a voltage of 
+We use a custom built 21V Battery Pack (NiMH), which the connects at a voltage of 
 - 21V directly to the wheel motors
 - 12V (BEC) to the jetson
 - 12V (BEC) to the arm servo board
