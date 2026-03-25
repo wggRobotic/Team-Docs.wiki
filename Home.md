@@ -24,9 +24,14 @@ For a more detailed overview, see: [About the Team](https://github.com/wggRoboti
 
 Our main robots and platforms are documented on separate pages:
 
-- [[N10 – RMRC Rover]]
-- [[Idefix – Quadruped Robo Dog]]
+Current projects: 
+
 - [[QUAC – All-Terrain Crawler]]
+- [[Idefix – Quadruped Robo Dog]]
+
+Former projects:
+
+- [[N10 – RMRC Rover]]
 - [[SLAM Test Platform – "noname"]]
 
 In case of **RoboCup 2026 Incheon** we participate with [[QUAC – All-Terrain Crawler]]
