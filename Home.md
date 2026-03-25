@@ -56,21 +56,7 @@ Overview:
 
 ---
 
-## 4. Technical Documentation
-
-Here we collect technical knowledge that is shared across projects:
-
-- setup guides for development environments (Ubuntu, ROS 2, simulation tools)
-- coding guidelines and repository structure
-- hardware tips (3D printing, wiring, calibration, etc.)
-- troubleshooting and FAQ
-
-Start here:  
-[[Technical Guides]]
-
----
-
-## 5. Team, Sponsors & Media
+## 4. Team, Sponsors & Media
 
 Information about the people and partners behind WGG Robotics:
 
@@ -83,7 +69,7 @@ More details:
 
 ---
 
-## 6. How to contribute
+## 5. How to contribute
 
 **Contact:** robotik@wgg-neumarkt.de  
 **Instagram:** [@wgg_robotic](https://www.instagram.com/wgg_robotic/)
