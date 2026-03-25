@@ -67,8 +67,13 @@ We plan to participate in the RoboCup Incheon 2026 with our newest robot, [QUAC]
 ## RoboCup 2025 - German Open (Nuremberg)
 ![Bild2](https://github.com/user-attachments/assets/cacc582d-aea6-4ad0-8e56-285f64552641)
 
+## school summer festival 2025
+![20251022_115230000_iOS](https://github.com/user-attachments/assets/5ea5cc76-fc38-4c47-b7d8-7026ec291b16)
+
 ## P-Seminar Award 2025 regional, Oberpfalz (Neumarkt)
 ![IMG_6935](https://github.com/user-attachments/assets/ab8edf2e-b782-437c-8796-656b3aa6dbab)
 
 ## P-Seminar Award 2025 Bavaria (Munich)
 ![P-SeminarVerleihung](https://github.com/user-attachments/assets/e43775c4-c849-4cbf-bd23-3e7f502319eb)
+
+
