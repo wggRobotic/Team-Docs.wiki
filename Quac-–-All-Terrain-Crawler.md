@@ -6,7 +6,8 @@ QUAC is meant to easily maintainable for students: mechanics, electronics and so
 
 With this robot, we will participate **RoboCup 2026 Incheon**. However, the robot is still under development, so further changes may be made.
 
-<img width="761" height="656" alt="image" src="https://github.com/user-attachments/assets/7ada250f-c631-41d3-bf23-b7cb9d6ace59" />
+<img width="45%" alt="crawler" src="https://github.com/user-attachments/assets/ebefe878-8e80-49b0-a117-7915ed13edad" />
+<img width="40%" alt="crawler-technical-drawing" src="https://github.com/user-attachments/assets/7ada250f-c631-41d3-bf23-b7cb9d6ace59" />
 
 ## Goals and Requirements
 We started working on this robot to participate in the RMRC League of the 2026 Robocup in Incheon, South Korea. The obstacle courses include the following challenges
@@ -34,7 +35,9 @@ All parts are designed and assembled in Autodesk Fusion CAD Software.
 
 # Structure
 ## Chassis
-### Materials
+
+<img src="https://github.com/user-attachments/assets/7416278d-e942-4690-bb34-0c74357a10f9" width="50%">
+
 
 Our chassis is made out of
 
@@ -227,12 +230,15 @@ The Robot can be simulated in Gazebo, although we currently have issues getting 
 
 # Gallery and Videos
 
+
+https://github.com/user-attachments/assets/d66a41c2-1b2a-4251-8147-9ce048fafd4a
+
 https://github.com/user-attachments/assets/9bc54b41-1b58-4f63-86b1-dafbe2ec1d4e
 
 <img src="https://github.com/user-attachments/assets/fdf07d85-dcc0-4096-af9c-986b5242d5b4" width="40%">
 
 https://github.com/user-attachments/assets/d1f712a1-bb26-40f7-8170-52603d5620d7
 
+<img src="https://github.com/user-attachments/assets/d9159d44-6bd0-4039-aae2-528441f34a52" width="40%">
 
-
-
+<img src="https://github.com/user-attachments/assets/bc37a06f-46da-412d-8d78-75acd332aab3" width="40%">
