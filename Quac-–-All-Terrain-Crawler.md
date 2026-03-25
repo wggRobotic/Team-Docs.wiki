@@ -107,7 +107,10 @@ They are controlled via RS485 bus
 
 ## Robotic arm
 
-The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list); two for vertically angle movement, one to open/close the gripper. One [camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) is mounted to the arm, as well as a [thermal camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) and a [magnetic field sensor](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors).
+The actuators of our arm are three Waveshare [ST3215 servos](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#part-list); two for vertically angle movement, one to open/close the gripper. These can be Daisy chained together, so only one cable actually needs to come down the arm. The servos can be controlled via position or velocity and have encoders for feedback. One [camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) is mounted to the arm, as well as a [thermal camera](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors) and a [magnetic field sensor](https://github.com/wggRobotic/Team-Docs/wiki/Quac-%E2%80%93-All-Terrain-Crawler#sensors).
+
+<img width="122" height="122" alt="image" src="https://github.com/user-attachments/assets/52093036-b20d-4ce4-8e06-54dfe82c45e4" />
+
 
 
 ## Sensors
@@ -173,7 +176,7 @@ The Robots state and Sensor Information is visualized in rviz2
 ![rviz2](https://github.com/user-attachments/assets/a74ec733-44ae-4e76-8566-e7506082d8e9)
 
 ## Simulation
-The Robot can be simulated in Gazebo, although we currently have issues getting the wheel friction right
+The Robot can be simulated in Gazebo, although we currently have issues getting the wheel friction right. Nevertheless, it proved really helpful for testing if most of our software actually works together. 
 
 ![gazebo](https://github.com/user-attachments/assets/c310d912-bc0b-4766-ad25-d55ab380d84b)
 
