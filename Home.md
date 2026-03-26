@@ -53,7 +53,7 @@ We document our competition history, preparation and results:
 - logs, photos and short reports
 
 Overview:  
-[[Competitions]]
+[Competitions](https://github.com/wggRobotic/Team-Docs/wiki/(C)-Competitions)
 
 ---
 
