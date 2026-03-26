@@ -19,11 +19,12 @@ All components, a list of the parts etc. can be found here:
 [Hardware](https://github.com/wggRobotic/CAD-Files-Idefix)
 
 # Mechanical Design
-The system uses **3 degrees of freedom (DoF)**:
-- **Ab/Ad:** Lateral abduction/adduction.
-- **Hip:** Forward and backward movement \
-      (flexion/extension).
-- **Knee:** Flexion/extension of the lower leg.
+A robotic leg consists of several rigid segments connected to one another via joints.
+The number of independently movable joints determines the degrees of freedom of the
+leg. Typically, there are the following three degrees of freedom per leg:
+- **Ab/Ad**: lateral movement (abduction/adduction)
+- **Hip**: forward and backward movement of the leg (flexion/extension),
+- **Knee**: bending and straightening of the lower leg
 
 # Mathematical Model
  The motion is calculated using two main kinematic methods:
@@ -32,5 +33,15 @@ The system uses **3 degrees of freedom (DoF)**:
 | **Forward Kinematics** | <img src="https://latex.codecogs.com/svg.latex?\color{white}\begin{pmatrix}\theta_1\\\theta_2\\\theta_3\end{pmatrix}\to\begin{pmatrix}x\\y\\z\end{pmatrix}" height="60"> |
 | **Inverse Kinematics** | <img src="https://latex.codecogs.com/svg.latex?\color{white}\begin{pmatrix}x\\y\\z\end{pmatrix}\to\begin{pmatrix}\theta_1\\\theta_2\\\theta_3\end{pmatrix}" height="60"> |
 
+# Design
+- **CAD Design**: Fusion360
+- **Material Mix**:
+  - 3D printing (freedom of geometry)
+  - Aluminum profiles (maximum rigidity)
+- **Iterative development**
+- **Direct drive**: Elimination of complex gear stages to prevent mechanical play.
+<img width="1000" alt="Basic_frame" src="https://github.com/user-attachments/assets/f7dab743-c86d-4090-a197-fa4000a54eba" />
+# Software
 Software here:
 [RoboDog](https://github.com/wggRobotic/Robodog)
+
