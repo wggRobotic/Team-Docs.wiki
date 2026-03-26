@@ -41,7 +41,7 @@ all joints are designed as direct drives.
 All components, a list of the parts etc. can be found here: 
 [Hardware](https://github.com/wggRobotic/CAD-Files-Idefix)
 
-<img width="250" alt="Basic_frame" src="https://github.com/user-attachments/assets/f7dab743-c86d-4090-a197-fa4000a54eba" />&nbsp;&nbsp;<img width="250" alt="Beiniterationen" src="https://github.com/user-attachments/assets/585baa58-6f69-4107-8516-9bf36ebd0349" />
+<img width="350" alt="Basic_frame" src="https://github.com/user-attachments/assets/f7dab743-c86d-4090-a197-fa4000a54eba" />&nbsp;&nbsp;<img width="350" alt="Beiniterationen" src="https://github.com/user-attachments/assets/585baa58-6f69-4107-8516-9bf36ebd0349" />
 
 
 # Software
