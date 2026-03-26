@@ -17,7 +17,7 @@ We:
 - participate in **RoboCup Rescue / RMRC** and other robotics competitions
 - work in small sub-teams on hardware, software and documentation
 
-For a more detailed overview, see: [About the Team](https://github.com/wggRobotic/Team-Docs/wiki/About-WGG-Robotics)
+For a more detailed overview, see: [About the Team](https://github.com/wggRobotic/Team-Docs/wiki/(A)-About-WGG-Robotics)
 
 ---
 
