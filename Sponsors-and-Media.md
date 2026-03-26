@@ -15,11 +15,11 @@ Current key sponsors and partners include:
 - [**Technische Hochschule Nürnberg**](https://www.th-nuernberg.de/) – academic partner providing lab visits, joint projects and expert input on mechanics, electronics and AI.
 - [**Siemens AG**](https://www.siemens.com/de/de.html) – supports our team with funding, access to industrial hardware and insights into real-world automation and robotics.
 - [**Dr. Fritz Faulhaber GmbH & Co. KG**](https://www.faulhaber.com/de/ueber-uns/standorte/dr-fritz-faulhaber-gmbh-co-kg-de/) – supports us with high-quality motors for our robot drives.
-- [**Würth Elektronik GmbH & Co. KG**](https://www.we-online.com/de) – supports us with electronic components for our robots and test setups.
-
+- [**DEHN SE**](https://www.dehn.de/de) – supports us with structural elements & financials for hardware and competition participation. 
+- [**NXTGN Solutions**](https://www.nxtgn.de/) - Works closely together to exchange expertise & supports us with clothing and hardware.
 In addition, we would like to thank further sponsors for their financial support:
 
-- [**DEHN SE**](https://www.dehn.de/de) – financial support for hardware and competition participation.
+- [**Stadt Neumarkt**](https://www.neumarkt.de/) & [**Landkreis Neumarkt**](https://www.landkreis-neumarkt.de/) - financial support for travel and project costs.
 - [**Raiffeisenbank Neumarkt**](https://www.raiba-neumarkt-opf.de/startseite.html) – financial support helping us cover travel and project costs.
 
 We try to use all support as efficiently as possible: for long-lasting hardware, shared tools in our Makerspace and travel costs for events like RoboCup.
