@@ -14,9 +14,6 @@ The first version was designed and built in under two months, which led to sever
 
 The lessons we learned in Eindhoven were incorporated into our new rover design. We developed a completely new modular main body. While the rocker-bogie suspension remains largely the same, the adjustments to the models and a different 3D-printing method have significantly improved the durability of the parts. Additionally, both the robotic arm and gripper feature a new design.
 
-![n10](https://github.com/user-attachments/assets/05689c98-f87e-4c6e-b1c4-a3f36440747d)
-
-
 All components, a list of the parts etc. can be found here: [N10_v.4.0](https://github.com/wggRobotic/CAD-Files-N10_version_4_0)
 
 Software is here:
