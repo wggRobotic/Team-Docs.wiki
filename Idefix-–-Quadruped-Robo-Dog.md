@@ -10,10 +10,32 @@ Here is the first iteration of our Idefix:
 
 ![robodog_prototyp](https://github.com/user-attachments/assets/fa6cc4b4-3944-4e14-9e58-a3b119fdba75)
 
+# Why Quadruped?
+- **Off-road capability** : Superior performance compared to wheeled or tracked vehicles on uneven terrain or steps.
+- **Stability** : Stable footing and adaptive obstacle navigation.
 # Hardware and Design
 
 All components, a list of the parts etc. can be found here: 
 [Hardware](https://github.com/wggRobotic/CAD-Files-Idefix)
+
+# Mechanical Design
+The system uses **3 degrees of freedom (DoF)**:
+- **Ab/Ad:** Lateral abduction/adduction.
+- **Hip:** Forward and backward movement \
+      (flexion/extension).
+- **Knee:** Flexion/extension of the lower leg.
+
+# Mathematical Model
+ The motion is calculated using two main kinematic paths:
+$$
+\begin{pmatrix}
+x \\
+y \\
+z
+\end{pmatrix}
+$$
+$\vec{\theta_1, \theta_2, \theta_3} \to \vec{x, y, z}$
+$\vec{x, y, z} \to \vec{\theta_1, \theta_2, \theta_3}$
 
 Software here:
 [RoboDog](https://github.com/wggRobotic/Robodog)
