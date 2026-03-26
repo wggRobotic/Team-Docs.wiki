@@ -61,8 +61,8 @@ which lead to brief, high force peaks, particularly when the leg touches down. T
 loads act directly on the servos’ gearboxes, which are usually heavily reduced, and can lead to 
 increased wear or mechanical damage.
 
-<img height="400" alt="st3215-servo-1" src="https://github.com/user-attachments/assets/15dbb9c1-8dfc-493c-8739-c8d6e49d4482" />
-<img height="400" alt="ST3215-Servo-details-21-3" src="https://github.com/user-attachments/assets/db995a87-1fd1-4380-b727-4b640a32e449" />
+<img height="350" alt="st3215-servo-1" src="https://github.com/user-attachments/assets/15dbb9c1-8dfc-493c-8739-c8d6e49d4482" />
+<img height="350" alt="ST3215-Servo-details-21-3" src="https://github.com/user-attachments/assets/db995a87-1fd1-4380-b727-4b640a32e449" />
 
 # Software
 Software here:
