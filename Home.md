@@ -17,7 +17,7 @@ We:
 - participate in **RoboCup Rescue / RMRC** and other robotics competitions
 - work in small sub-teams on hardware, software and documentation
 
-For a more detailed overview, see: [About the Team](https://github.com/wggRobotic/Team-Docs/wiki/(A)-About-WGG-Robotics)
+For a more detailed overview, see: [About the Team](https://github.com/wggRobotic/Team-Docs/wiki/1.-About-WGG-Robotics)
 
 ---
 
@@ -27,15 +27,15 @@ Our main robots and platforms are documented on separate pages:
 
 Current projects: 
 
-- [[QUAC – All-Terrain Crawler]]
-- [[Idefix – Quadruped Robo Dog]]
+- [QUAC – All-Terrain Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)
+- [Idefix – Quadruped Robo Dog](https://github.com/wggRobotic/Team-Docs/wiki/5.-Idefix-%E2%80%93-Quadruped-Robo-Dog)
 
 Former projects:
 
-- [[N10 – RMRC Rover]]
-- [[SLAM Test Platform – "noname"]]
+- [N10 – RMRC Rover](https://github.com/wggRobotic/Team-Docs/wiki/6.-N10-%E2%80%93-RMRC-Rover)
+- [SLAM Test Platform – "noname"](https://github.com/wggRobotic/Team-Docs/wiki/7.-SLAM-Test-Platform-%E2%80%93-%22noname%22)
 
-We are planning to participate in **RoboCup 2026 Incheon** with [[QUAC – All-Terrain Crawler]]
+We are planning to participate in **RoboCup 2026 Incheon** with [QUAC – All-Terrain Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)
 
 Each project page contains:
 - a short description and goals
@@ -53,7 +53,7 @@ We document our competition history, preparation and results:
 - logs, photos and short reports
 
 Overview:  
-[Competitions](https://github.com/wggRobotic/Team-Docs/wiki/(C)-Competitions)
+[Competitions](https://github.com/wggRobotic/Team-Docs/wiki/3.-Competitions)
 
 ---
 
