@@ -26,16 +26,11 @@ The system uses **3 degrees of freedom (DoF)**:
 - **Knee:** Flexion/extension of the lower leg.
 
 # Mathematical Model
- The motion is calculated using two main kinematic paths:
-$$
-\begin{pmatrix}
-x \\
-y \\
-z
-\end{pmatrix}
-$$
-$\vec{\theta_1, \theta_2, \theta_3} \to \vec{x, y, z}$
-$\vec{x, y, z} \to \vec{\theta_1, \theta_2, \theta_3}$
+ The motion is calculated using two main kinematic methods:
+| Method | Mathematical Model |
+| :--- | :--- |
+| **Forward Kinematics** | <img src="https://latex.codecogs.com/svg.latex?\color{white}\begin{pmatrix}\theta_1\\\theta_2\\\theta_3\end{pmatrix}\to\begin{pmatrix}x\\y\\z\end{pmatrix}" height="60"> |
+| **Inverse Kinematics** | <img src="https://latex.codecogs.com/svg.latex?\color{white}\begin{pmatrix}x\\y\\z\end{pmatrix}\to\begin{pmatrix}\theta_1\\\theta_2\\\theta_3\end{pmatrix}" height="60"> |
 
 Software here:
 [RoboDog](https://github.com/wggRobotic/Robodog)
