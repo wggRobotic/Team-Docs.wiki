@@ -12,6 +12,48 @@ barrier of entry into robotics research.
 
 A wide variety of challenges face response robots operating in confined spaces. This competition encourages teams to develop solutions to problems that include driving over rough terrain, sensing the environment, picking up and delivering objects, intuitive operator control and autonomous behaviours. Solutions to these challenges will be highly interdisciplinary, covering mechanics, electronics, computing and art. The competition is structured so as to reward teams that do well overall, as well as teams that demonstrate innovative advances in specific challenges.
 
+## The Parcours:
+
+The preliminary round of the RMRC league consists of known course sections that must be completed within fixed 5-minute time slots. During each run, scoring is typically based on how many times each section is successfully completed. The goal is therefore to navigate the course as quickly and efficiently as possible in order to achieve as many repetitions as possible. The main challenge lies in the terrain, which demands robust mechanics and reliable autonomous navigation, if possible.
+
+**Elevated Ramps**
+
+![IMG_9406](https://github.com/user-attachments/assets/406ec1a0-c936-46b7-aa6b-14bea797e4cd)
+
+**K-Rails (elevated)**
+
+![IMG_9409](https://github.com/user-attachments/assets/e99cfa86-4569-4e00-9b68-add04ff76d92)
+
+**Incline and Center**
+
+![IMG_9407](https://github.com/user-attachments/assets/ef4e52d0-0472-44b3-a85e-b2b1e52d5731)
+
+**Laybrinth (K-Rail configuration)
+
+![IMG_9412](https://github.com/user-attachments/assets/7488cb25-8cb7-4efc-9f48-039bdb2fc973)
+
+**Ramps on Crossover**
+
+![IMG_9410](https://github.com/user-attachments/assets/abda7f6b-d677-42e2-bfe1-99f9b61124c8)
+
+**Sand and Gravel**
+
+![IMG_9411](https://github.com/user-attachments/assets/e6b6c91a-e795-486a-aca7-8760e2d2047c)
+
+**Hurdle Terrain**
+
+![IMG_9408](https://github.com/user-attachments/assets/2ea69d48-6125-4fc7-9a17-32e9a0130e59)
+
+**Stairs**
+
+![IMG_9413](https://github.com/user-attachments/assets/fc55bb86-b641-42cd-9d3d-27ffcdad2f82)
+
+**Align**
+
+![IMG_9414](https://github.com/user-attachments/assets/0b032653-86f9-4580-a59b-f9fd05e23ae1)
+
+
+
 ## **The Community:**
 
 The RoboCupRescue Robot League is an international community of teams from all over the world. Administered by the US Department of Commerce National Institute of Standards and Technology, in collaboration with an international committee of organisers, this community uses competitions and teaching camps to advance the state of the art in response robotics. Alumni of this competition include the Quince robots that were crucial in the response to the Fukushima Dai-ichi Nuclear Power Plant disaster.
