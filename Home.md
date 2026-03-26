@@ -35,7 +35,7 @@ Former projects:
 - [[N10 – RMRC Rover]]
 - [[SLAM Test Platform – "noname"]]
 
-In case of **RoboCup 2026 Incheon** we participate with [[QUAC – All-Terrain Crawler]]
+We are planning to participate in **RoboCup 2026 Incheon** with [[QUAC – All-Terrain Crawler]]
 
 Each project page contains:
 - a short description and goals
