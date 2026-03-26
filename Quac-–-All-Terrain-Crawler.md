@@ -31,7 +31,7 @@ Further more, everything done autonomous would give quadruple the points, which 
 
 Because autonomous conquering of the parkour was the main goal, we all agreed that we'll design the robot around that. A "complicated" robot design like for our [N10](https://github.com/wggRobotic/Team-Docs/wiki/N10-%E2%80%93-RMRC-Rover) on the one hand would make it difficult to model and to know, where each movable component is currently, but we also had a massive pool of potential error sources each time we encountered one. That's why we decided on a simple structure with 4 wheels, which are fixed to the robots's chassis.
 
-All parts are designed and assembled in Autodesk Fusion CAD Software. 
+All parts are designed and assembled in Autodesk Fusion CAD Software. CAD-files can be found [here](https://github.com/wggRobotic/CAD-Files-QUAC).
 
 <img src="https://github.com/user-attachments/assets/bb323e08-f58d-4497-82e3-83ba6895eac4" width="45%">
 <img src="https://github.com/user-attachments/assets/f8df1242-3aa4-4a34-b4a5-b39910a5e8c2" width="50%">
