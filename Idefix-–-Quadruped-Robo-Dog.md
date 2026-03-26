@@ -13,10 +13,6 @@ Here is the first iteration of our Idefix:
 # Why Quadruped?
 - **Off-road capability** : Superior performance compared to wheeled or tracked vehicles on uneven terrain or steps.
 - **Stability** : Stable footing and adaptive obstacle navigation.
-# Hardware and Design
-
-All components, a list of the parts etc. can be found here: 
-[Hardware](https://github.com/wggRobotic/CAD-Files-Idefix)
 
 # Mechanical Design
 A robotic leg consists of several rigid segments connected to one another via joints.
@@ -34,13 +30,22 @@ leg. Typically, there are the following three degrees of freedom per leg:
 | **Inverse Kinematics** | <img src="https://latex.codecogs.com/svg.latex?\color{white}\begin{pmatrix}x\\y\\z\end{pmatrix}\to\begin{pmatrix}\theta_1\\\theta_2\\\theta_3\end{pmatrix}" height="60"> |
 
 # Design
-- **CAD Design**: Fusion360
-- **Material Mix**:
-  - 3D printing (freedom of geometry)
-  - Aluminum profiles (maximum rigidity)
-- **Iterative development**
-- **Direct drive**: Elimination of complex gear stages to prevent mechanical play.
-<img width="1000" alt="Basic_frame" src="https://github.com/user-attachments/assets/f7dab743-c86d-4090-a197-fa4000a54eba" />
+The quadruped robot was designed in Fusion 360 and subsequently manufactured using 3D
+printing in combination with aluminum profiles to ensure high structural stiffness.
+An iterative approach was chosen as part of the development process. The design
+of the legs was refined over several iterations to gradually improve mechanical properties
+such as stiffness and load-bearing capacity.
+To avoid disadvantages caused by manufacturing tolerances in 3D printing and the resulting play,
+all joints are designed as direct drives.
+
+All components, a list of the parts etc. can be found here: 
+[Hardware](https://github.com/wggRobotic/CAD-Files-Idefix)
+
+<img width="500" alt="Basic_frame" src="https://github.com/user-attachments/assets/f7dab743-c86d-4090-a197-fa4000a54eba" />
+
+<img width="500" alt="Beiniterationen" src="https://github.com/user-attachments/assets/585baa58-6f69-4107-8516-9bf36ebd0349" />
+
+
 # Software
 Software here:
 [RoboDog](https://github.com/wggRobotic/Robodog)
