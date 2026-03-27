@@ -17,6 +17,7 @@ Current key sponsors and partners include:
 - [**Dr. Fritz Faulhaber GmbH & Co. KG**](https://www.faulhaber.com/de/ueber-uns/standorte/dr-fritz-faulhaber-gmbh-co-kg-de/) – supports us with high-quality motors for our robot drives.
 - [**DEHN SE**](https://www.dehn.de/de) – supports us with structural elements & financials for hardware and competition participation. 
 - [**NXTGN Solutions**](https://www.nxtgn.de/) - Works closely together to exchange expertise & supports us with clothing and hardware.
+
 In addition, we would like to thank further sponsors for their financial support:
 
 - [**Stadt Neumarkt**](https://www.neumarkt.de/) & [**Landkreis Neumarkt**](https://www.landkreis-neumarkt.de/) - financial support for travel and project costs.
