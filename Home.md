@@ -35,7 +35,7 @@ Former projects:
 - [N10 – RMRC Rover](https://github.com/wggRobotic/Team-Docs/wiki/6.-N10-%E2%80%93-RMRC-Rover)
 - [SLAM Test Platform – "noname"](https://github.com/wggRobotic/Team-Docs/wiki/7.-SLAM-Test-Platform-%E2%80%93-%22noname%22)
 
-We are planning to participate in **RoboCup 2026 Incheon** with [QUAC – All-Terrain Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)
+We will participate in **RoboCup 2026 Incheon** with [QUAC – All-Terrain Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)
 
 Each project page contains:
 - a short description and goals
