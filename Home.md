@@ -25,17 +25,24 @@ For a more detailed overview, see: [About the Team](https://github.com/wggRoboti
 
 Our main robots and platforms are documented on separate pages:
 
-Current projects: 
+
+
+In 2026 we participate in the **RoboCup 2026 Incheon** with our Crawler-Robot QUAC: 
 
 - [QUAC – All-Terrain Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)
+
+
+
+
+
+Other Current project: 
+
 - [Idefix – Quadruped Robo Dog](https://github.com/wggRobotic/Team-Docs/wiki/5.-Idefix-%E2%80%93-Quadruped-Robo-Dog)
 
 Former projects:
 
 - [N10 – RMRC Rover](https://github.com/wggRobotic/Team-Docs/wiki/6.-N10-%E2%80%93-RMRC-Rover)
 - [SLAM Test Platform – "noname"](https://github.com/wggRobotic/Team-Docs/wiki/7.-SLAM-Test-Platform-%E2%80%93-%22noname%22)
-
-We will participate in **RoboCup 2026 Incheon** with [QUAC – All-Terrain Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)
 
 Each project page contains:
 - a short description and goals
