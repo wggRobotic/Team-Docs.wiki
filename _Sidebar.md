@@ -10,7 +10,7 @@
   - [Mechanics](4.1-Quac-–-Mechanics)
   - [Electronics](4.2-Quac-–-Electronics)
   - [Software](4.3-Quac-–-Software-(ROS-2))
-- [Pluto – Quadruped](5.-Pluto-–-Rescue-Quadruped)
+- [Pluto – Quadruped](https://github.com/wggRobotic/Team-Docs/wiki/Pluto-%E2%80%93-Rescue-Quadruped)
 - [Open Duck Mini](6.-Open-Duck-Mini)
 
 **Former Projects**
