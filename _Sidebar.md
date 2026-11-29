@@ -12,7 +12,7 @@
   - [Software](4.3-Quac-–-Software-(ROS-2))
 - [Pluto – Quadruped](https://github.com/wggRobotic/Team-Docs/wiki/Pluto-%E2%80%93-Rescue-Quadruped)
   - [Chassis](https://github.com/wggRobotic/Team-Docs/wiki/Pluto%E2%80%90Chassis)
-  - [Leg](Pluto---Leg)
+  - [Leg](https://github.com/wggRobotic/Team-Docs/wiki/Pluto-Leg)
 - [Open Duck Mini](6.-Open-Duck-Mini)
 
 **Former Projects**
