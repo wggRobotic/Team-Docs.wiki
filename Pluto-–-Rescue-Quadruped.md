@@ -1,6 +1,7 @@
 # Pluto – Rescue Quadruped
 
-> 📷 **IMAGE:** Title image – render or photo of Pluto (full view, ideally in a dynamic pose)
+<img width="600" alt="Neuer_Roboterhund_Rendering" src="https://github.com/user-attachments/assets/8ecff6b9-2587-4b5d-b050-2e17195e84f0" />
+
 
 Pluto is the new quadruped robot of WGG Robotics. It is the successor of our first robot dog [Idefix](https://github.com/wggRobotic/Team-Docs/wiki/5.-Idefix-%E2%80%93-Quadruped-Robo-Dog) and builds directly on everything we learned while developing it. Our goal is a fast, robust and dynamic legged robot for rescue scenarios, and a platform on which we can explore modern control methods such as Reinforcement Learning and Model Predictive Control.
 
@@ -90,11 +91,25 @@ The new actuators require some fundamental changes compared to our previous robo
 
 > 📷 **IMAGE:** Block diagram of the electronics (battery, power distribution, CAN bus, computer)
 
-## The Main Challenge: Weight
+The twelve actuators alone weigh about 4.7 kg. That leaves less than 3 kg for the frame, legs, battery, computer and electronics.
 
-The twelve actuators alone weigh about 5–6 kg. That leaves only around 2 kg for the frame, battery, computer and electronics.
+### Weight budget (current estimate)
+
+| Group | Main components | Weight | Share |
+| :--- | :--- | ---: | ---: |
+| Actuators | 12 × SteadyWin GIM6010-8 | 4,656 g | 62 % |
+| Legs | thighs (aluminium), shanks (PA12), knee shafts, linkages, bearings | 983 g | 13 % |
+| Chassis | aluminium profiles 10 × 10 mm, hip motor mounts, PA12 side walls, internal plates, screws | 906 g | 12 % |
+| Battery | 6S LiPo, 4.5 Ah | 615 g | 8 % |
+| Computer | NVIDIA Jetson Orin Nano Dev Kit | 180 g | 2 % |
+| Sensors | Luxonis OAK-D W | 91 g | 1 % |
+| Cover | chassis cover (3D printed) | 76 g | 1 % |
+| **Total** | | **≈ 7.5 kg** | |
+
+Feet, cables and the CAN adapter are not yet included. The target of 7–8 kg is therefore reachable, but there is very little margin left.
 
 Using stronger motors does not solve this problem: more torque also means more weight, so the gain is lost again. The key to Pluto is therefore a **lightweight yet stiff mechanical design**. Every component has to be optimised for weight without compromising stability.
+
 
 ## Detailed Documentation
 
