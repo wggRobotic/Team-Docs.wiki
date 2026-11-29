@@ -20,7 +20,7 @@ The key idea of the design: **all three actuators sit at the hip.** None of them
 
 ### Hip bracket
 
-The **hip bracket** is a U-shaped aluminium part that connects the ab/adduction actuator with the hip and knee actuators. The two actuators lie in its curved cradle, one behind the other on a common axis. The lugs at the corners carry the connection to the ab/adduction actuator and to the bearing in the end plate of the chassis (see [Chassis – End plates](Pluto-–-Chassis#end-plates)).
+The **hip bracket** is a U-shaped aluminium part that connects the ab/adduction actuator with the hip and knee actuators. The two actuators lie in its curved cradle, one behind the other on a common axis. The lugs at the corners carry the connection to the ab/adduction actuator and to the bearing in the end plate of the chassis (see [Chassis – End plates](https://github.com/wggRobotic/Team-Docs/wiki/Pluto%E2%80%90Chassis#end-plates)).
 
 To keep manufacturing simple, the bracket is made of **three flat segments**: a base plate and two side walls. Each segment can be laser cut from aluminium sheet, so no milling is needed. The segments are then bolted together with M3 screws.
 
